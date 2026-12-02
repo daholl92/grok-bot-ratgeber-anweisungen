@@ -8,7 +8,7 @@
 - Aufwand: klein (ein Satz, wenige Minuten)
 - Risiko: niedrig: legt nur Neues an
 - Passt für: passt auch mit einem Bot
-- Startpaket: Teile davon stehen schon im Startpaket. Vor dem Einbauen prüfen, was fehlt.
+- Grundregeln: Teile davon stehen schon im Baustein „Grundregeln Sicherheit“ (ID grundregeln-sicherheit, Paket Schlank). Vor dem Einbauen prüfen, was fehlt.
 - Quelle im Buch: Band 1, Anhang
 
 Wann das nützt: Wenn Sie einem Bot einen Steckbrief als Profil geben (Kapitel 4).

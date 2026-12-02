@@ -6,7 +6,9 @@ Jeder Baustein hat eine eigene Datei. Die Pakete (Schlank, Mittel, Vollumfängli
 
 Regeln, die für fast jeden Bot gelten: Sicherheit, Fehlerverhalten, verlässliche Berichte.
 
-- [Startpaket: zwölf Grundregeln](grundregeln/startpaket.md) (Schlank)
+- [Grundregeln Sicherheit](grundregeln/grundregeln-sicherheit.md) (Schlank)
+- [Grundregeln Sparen – Kern](grundregeln/grundregeln-sparen-kern.md) (Schlank)
+- [Grundregeln Sparen – Ausbau](grundregeln/grundregeln-sparen-ausbau.md) (Mittel)
 - [Muster: ein Bericht, den Sie prüfen können](grundregeln/b1-k2-3.md) (Schlank)
 - [Vorlage 3: Hausregeln (Kapitel 6)](grundregeln/b1-anhang-3.md) (Mittel)
 - [Hausregel: Startzeit nennen, Dauer schätzen, erst recherchieren](grundregeln/b2-k1-3.md) (Mittel)

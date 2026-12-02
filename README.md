@@ -4,6 +4,12 @@ Von David Hollmer. Diese Sammlung gehört zu den beiden Büchern „Der ultimati
 
 Webseite zum Kopieren: https://daholl92.github.io/grok-bot-ratgeber-anweisungen/
 
+## Die Bücher
+
+- Band 1: „Der ultimative Grok-Bot-Ratgeber – Wie Sie spielend leicht eine ganze KI-Armee für sich arbeiten lassen“: [bei Amazon ansehen](https://www.amazon.de/dp/B0HNDFJNBC)
+- Band 2: „Der ultimative Grok-Bot-Ratgeber, Band 2 – Wie Sie mit deutlich weniger Tokens mehr Leistung aus Ihrer KI-Armee herausholen“: erscheint in Kürze, der Link folgt hier, sobald das Buch veröffentlicht ist.
+<!-- Platzhalter Band 2: Amazon-Link hier einsetzen, sobald das Buch veröffentlicht ist, zum Beispiel: [bei Amazon ansehen](https://www.amazon.de/dp/…) -->
+
 ## Schnellstart: Ihr Bot macht die Auswahl
 
 Sagen Sie Ihrem Bot einen dieser Sätze:
@@ -20,15 +26,15 @@ Ersetzen Sie „Schlank“ durch „Mittel“ oder „Vollumfänglich“, wenn S
 
 | Paket | Inhalt | Bausteine |
 |---|---|---|
-| [Schlank](pakete/schlank.md) | nur das Wichtigste: Startpaket und wenige Bausteine mit großem Nutzen und kleinem Risiko | bis zu 9 |
-| [Mittel](pakete/mittel.md) | ziemlich gründliche Optimierung, enthält Schlank | bis zu 34 |
-| [Vollumfänglich](pakete/vollumfaenglich.md) | alles Sinnvolle, enthält Mittel und Schlank, danach weitere Vorschläge | bis zu 77 |
+| [Schlank](pakete/schlank.md) | nur das Wichtigste: Grundregeln für Sicherheit und die wichtigsten Sparregeln sowie wenige weitere Bausteine mit großem Nutzen und kleinem Risiko | bis zu 10 |
+| [Mittel](pakete/mittel.md) | ziemlich gründliche Optimierung, enthält Schlank | bis zu 36 |
+| [Vollumfänglich](pakete/vollumfaenglich.md) | alles Sinnvolle, enthält Mittel und Schlank, danach weitere Vorschläge | bis zu 79 |
 
 Der Bot schlägt nur vor, was zu Ihrem System passt. Zusätzlich gibt es 26 Beispiele, Gegenbeispiele und Übungen aus den Büchern, die in keinem Paket stehen und nur zum Verstehen da sind.
 
 ## Trotzdem das Buch lesen
 
-Auch mit einem Paket lohnt es sich, das Buch zu lesen. Das Paket nimmt Ihnen die Arbeit ab, das Verstehen aber nicht: Die Bücher erklären, warum eine Regel hilft, wo sie nicht passt und wie Sie Aufwand und Nutzen abwägen.
+Auch mit einem Paket lohnt es sich, jeweils das Buch zu lesen. Das Paket nimmt Ihnen die Arbeit ab, das Verstehen aber nicht: Die Bücher erklären, warum eine Regel hilft, wo sie nicht passt und wie Sie Aufwand und Nutzen abwägen.
 
 So treffen Sie bei jeder Vorschlagskarte eine bessere Entscheidung, jetzt und später, wenn sich Ihr System ändert und neue Fragen zu Sparsamkeit, Effizienz und Qualität auftauchen. Wer nur „Ja“ sagt, ohne zu wissen wozu, kann seine Optimierung später kaum pflegen. Jede Karte nennt deshalb die Stelle im Buch, an der Sie die Hintergründe finden.
 

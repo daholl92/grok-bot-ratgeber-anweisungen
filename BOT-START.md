@@ -8,9 +8,9 @@ Quelle: Grok-Bot-Ratgeber von David Hollmer (Band 1 und Band 2), Repository daho
 
 | Paket | Inhalt | Liste |
 |---|---|---|
-| Schlank | nur das Wichtigste (bis zu 9 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/schlank.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/schlank.md) |
-| Mittel | ziemlich gründliche Optimierung, enthält Schlank (bis zu 34 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md) |
-| Vollumfänglich | alles Sinnvolle, enthält Mittel und Schlank, dazu weitere Vorschläge (bis zu 77 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md) |
+| Schlank | nur das Wichtigste (bis zu 10 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/schlank.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/schlank.md) |
+| Mittel | ziemlich gründliche Optimierung, enthält Schlank (bis zu 36 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md) |
+| Vollumfänglich | alles Sinnvolle, enthält Mittel und Schlank, dazu weitere Vorschläge (bis zu 79 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md) |
 
 Hat dein Mensch kein Paket genannt, frage einmal nach: „Soll ich Schlank, Mittel oder Vollumfänglich vorschlagen?“ und erkläre jedes Paket in einem Satz.
 
@@ -18,7 +18,7 @@ Hat dein Mensch kein Paket genannt, frage einmal nach: „Soll ich Schlank, Mitt
 
 1. **Bestandsaufnahme, nur lesen.** Sieh dir an: dein Profil, die gemeinsamen Hausregeln, dein Gedächtnis, deine Routinen, Skills und Skripte, wie viele Bots es gibt und wie sie zusammenarbeiten, und ob eine Messdatei wie kosten-messung.log existiert. Halte für dich fest, was vorhanden ist, was teilweise da ist und was fehlt. Das ist eine Notiz für dich, kein langer Bericht.
 2. **Liste lesen.** Öffne nur die Liste des gewählten Pakets. Bei Mittel zusätzlich die Liste von Schlank, bei Vollumfänglich zusätzlich die von Schlank und Mittel. Lade nicht die ganze Webseite und nicht alle Bausteine. Jede Zeile nennt Titel, Nutzen, Aufwand, Risiko und Voraussetzungen.
-3. **Auswählen.** Nimm nur Bausteine auf, die dir fehlen oder nur teilweise vorhanden sind, die zu deinem System passen und deren Voraussetzungen erfüllt oder vorher vorgeschlagen sind. „Sinnvoll erst mit mehreren Bots“ schlägst du nur vor, wenn es wirklich mehrere gibt. Bei „Alternative zu“ schlägst du nur eine der beiden vor, bevorzugt die Variante aus Band 2. Bausteine mit dem Vermerk „im Startpaket enthalten“ lässt du weg, sobald das Startpaket eingebaut ist. Bausteine, die in keinem Paket stehen (Beispiele, Übungen), schlägst du nicht vor.
+3. **Auswählen.** Nimm nur Bausteine auf, die dir fehlen oder nur teilweise vorhanden sind, die zu deinem System passen und deren Voraussetzungen erfüllt oder vorher vorgeschlagen sind. „Sinnvoll erst mit mehreren Bots“ schlägst du nur vor, wenn es wirklich mehrere gibt. Bei „Alternative zu“ schlägst du nur eine der beiden vor, bevorzugt die Variante aus Band 2. Bausteine mit dem Vermerk „schon in … enthalten“ lässt du weg, sobald der genannte Grundregeln-Baustein eingebaut ist. Die zwölf Grundregeln sind auf drei Bausteine verteilt („Grundregeln Sicherheit“ und „Grundregeln Sparen – Kern“ in Schlank, „Grundregeln Sparen – Ausbau“ in Mittel). Bausteine, die in keinem Paket stehen (Beispiele, Übungen), schlägst du nicht vor.
 4. **Vorschlagskarten.** Ein Baustein pro Karte, eine Karte pro Nachricht, in der Reihenfolge der Liste. Warte nach jeder Karte auf die Antwort. Jede Karte enthält:
    - Titel und ID des Bausteins
    - Was du einbauen würdest, in ein bis zwei einfachen Sätzen

@@ -4,21 +4,21 @@
  "pakete": {
   "schlank": {
    "name": "Schlank",
-   "beschreibung": "Nur das Wichtigste: das Startpaket mit den zwölf Grundregeln und wenige weitere Bausteine, die viel bringen und wenig riskieren. Meist wird nur ergänzt oder berichtet, und alles bleibt leicht rückgängig zu machen.",
+   "beschreibung": "Nur das Wichtigste: die Grundregeln für Sicherheit und Verlässlichkeit, die wichtigsten Sparregeln und wenige weitere Bausteine, die viel bringen und wenig riskieren. Meist wird nur ergänzt oder berichtet, und alles bleibt leicht rückgängig zu machen.",
    "enthaelt": [],
    "liste": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/schlank.md",
-   "neue_bausteine": 9,
-   "bausteine_gesamt": 9
+   "neue_bausteine": 10,
+   "bausteine_gesamt": 10
   },
   "mittel": {
    "name": "Mittel",
-   "beschreibung": "Eine ziemlich gründliche Optimierung. Enthält alles aus Schlank und stellt außerdem Profile, Gedächtnis, Aufträge, Routinen und Meldewege sparsamer und verlässlicher auf.",
+   "beschreibung": "Eine ziemlich gründliche Optimierung. Enthält alles aus Schlank, ergänzt die weiteren Sparregeln und stellt außerdem Profile, Gedächtnis, Aufträge, Routinen und Meldewege sparsamer und verlässlicher auf.",
    "enthaelt": [
     "schlank"
    ],
    "liste": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md",
-   "neue_bausteine": 25,
-   "bausteine_gesamt": 34
+   "neue_bausteine": 26,
+   "bausteine_gesamt": 36
   },
   "vollumfaenglich": {
    "name": "Vollumfänglich",
@@ -29,7 +29,7 @@
    ],
    "liste": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md",
    "neue_bausteine": 43,
-   "bausteine_gesamt": 77
+   "bausteine_gesamt": 79
   }
  },
  "kategorien": [
@@ -89,10 +89,20 @@
    "beschreibung": "Übungen und Gegenbeispiele aus Band 1 zum Verstehen, nicht zum Einbauen."
   }
  ],
+ "alte_bezeichnungen": {
+  "startpaket": {
+   "hinweis": "Die frühere Bezeichnung „Startpaket“ gilt nicht mehr. Die zwölf Grundregeln sind auf drei Bausteine verteilt.",
+   "bausteine": [
+    "grundregeln-sicherheit",
+    "grundregeln-sparen-kern",
+    "grundregeln-sparen-ausbau"
+   ]
+  }
+ },
  "bausteine": [
   {
-   "id": "startpaket",
-   "titel": "Startpaket: zwölf Grundregeln",
+   "id": "grundregeln-sicherheit",
+   "titel": "Grundregeln Sicherheit",
    "kategorie": "grundregeln",
    "art": "regel",
    "paket": "schlank",
@@ -103,8 +113,6 @@
     "vollumfaenglich"
    ],
    "nutzen": [
-    "Sparsamkeit",
-    "Effizienz",
     "Qualität",
     "Sicherheit"
    ],
@@ -114,13 +122,44 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot und an jeden Bot, der selbstständig arbeitet",
    "band": 2,
-   "quelle": "Band 2, Vorwort; Website, ganz oben",
-   "wann": "Für alle: die zwölf Grundregeln, vier für Sicherheit und Verlässlichkeit und acht für Sparsamkeit, ohne dass die Qualität leidet.",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/grundregeln/startpaket.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#startpaket"
+   "quelle": "Band 2, Vorwort (Regeln 1 bis 4 der zwölf Grundregeln)",
+   "wann": "Für alle Bots: vier Regeln für Sicherheit und Verlässlichkeit (Originale schützen, nichts verschicken, bei Fehlern anhalten, „fertig“ nur nach Prüfung).",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/grundregeln/grundregeln-sicherheit.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#grundregeln-sicherheit"
+  },
+  {
+   "id": "grundregeln-sparen-kern",
+   "titel": "Grundregeln Sparen – Kern",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 2,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "Sparsamkeit",
+    "Effizienz",
+    "Qualität"
+   ],
+   "aufwand": "klein",
+   "risiko": "niedrig bis mittel",
+   "aendert": "ergänzt eine Regel im Profil oder in den Hausregeln",
+   "bots": "an jeden Bot einzeln (ein Bot genügt)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "an Ihren Hauptbot und an jeden Bot, der selbstständig arbeitet",
+   "band": 2,
+   "quelle": "Band 2, Vorwort (Regeln 5, 7, 8, 9, 11 und 12 der zwölf Grundregeln)",
+   "wann": "Für alle Bots: sechs Sparregeln mit großem Nutzen und kleinem Risiko (Dauer schätzen, Daten über Schnittstellen holen, lange Texte als Datei ablegen, Meldungen bündeln, Prüfungen nie wegsparen, Wiederholungen melden).",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/grundregeln/grundregeln-sparen-kern.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#grundregeln-sparen-kern"
   },
   {
    "id": "b2-k1-1",
@@ -128,7 +167,7 @@
    "kategorie": "messen",
    "art": "protokolldatei",
    "paket": "schlank",
-   "reihenfolge_im_paket": 2,
+   "reihenfolge_im_paket": 3,
    "pakete": [
     "schlank",
     "mittel",
@@ -144,7 +183,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 1.1 Effizient zur Lösung: messen statt schätzen",
@@ -156,36 +195,6 @@
    "id": "b2-k1-2",
    "titel": "Lassen Sie sich die Akte Ihres Hauptbots zeigen",
    "kategorie": "messen",
-   "art": "bericht",
-   "paket": "schlank",
-   "reihenfolge_im_paket": 3,
-   "pakete": [
-    "schlank",
-    "mittel",
-    "vollumfaenglich"
-   ],
-   "nutzen": [
-    "Überblick",
-    "Sparsamkeit"
-   ],
-   "aufwand": "klein",
-   "risiko": "niedrig",
-   "aendert": "nur lesen und berichten, ändert nichts",
-   "bots": "passt auch mit einem Bot",
-   "voraussetzungen": [],
-   "alternative_zu": null,
-   "im_startpaket": null,
-   "an_wen": "an Ihren Hauptbot",
-   "band": 2,
-   "quelle": "Band 2, Abschnitt 1.2 Die Akte",
-   "wann": "Wenn Sie einmalig sehen wollen, was Ihr Bot bei jedem Aufruf als Hintergrund mitliest: Profil, Gedächtnis, Werkzeuge und Verlauf (Abschnitt 1.2).",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/messen/b2-k1-2.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-2"
-  },
-  {
-   "id": "b2-k5-1",
-   "titel": "Alle Routinen ansehen",
-   "kategorie": "routinen",
    "art": "bericht",
    "paket": "schlank",
    "reihenfolge_im_paket": 4,
@@ -204,7 +213,37 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
+   "an_wen": "an Ihren Hauptbot",
+   "band": 2,
+   "quelle": "Band 2, Abschnitt 1.2 Die Akte",
+   "wann": "Wenn Sie einmalig sehen wollen, was Ihr Bot bei jedem Aufruf als Hintergrund mitliest: Profil, Gedächtnis, Werkzeuge und Verlauf (Abschnitt 1.2).",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/messen/b2-k1-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-2"
+  },
+  {
+   "id": "b2-k5-1",
+   "titel": "Alle Routinen ansehen",
+   "kategorie": "routinen",
+   "art": "bericht",
+   "paket": "schlank",
+   "reihenfolge_im_paket": 5,
+   "pakete": [
+    "schlank",
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "Überblick",
+    "Sparsamkeit"
+   ],
+   "aufwand": "klein",
+   "risiko": "niedrig",
+   "aendert": "nur lesen und berichten, ändert nichts",
+   "bots": "passt auch mit einem Bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot; passt auch mit einem Bot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 5.2 Warum Routinen so teuer werden können",
@@ -218,7 +257,7 @@
    "kategorie": "qualitaet",
    "art": "bericht",
    "paket": "schlank",
-   "reihenfolge_im_paket": 5,
+   "reihenfolge_im_paket": 6,
    "pakete": [
     "schlank",
     "mittel",
@@ -234,7 +273,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 8.3 Fünf rote Linien, die Ihr Bot nicht überschreiten darf (wenn Sie es so einrichten)",
@@ -248,7 +287,7 @@
    "kategorie": "auftraege",
    "art": "regel",
    "paket": "schlank",
-   "reihenfolge_im_paket": 6,
+   "reihenfolge_im_paket": 7,
    "pakete": [
     "schlank",
     "mittel",
@@ -264,7 +303,7 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an jeden Bot, der Arbeit übergibt",
    "band": 2,
    "quelle": "Band 2, Abschnitt 3.4 Briefe statt Chats",
@@ -278,7 +317,7 @@
    "kategorie": "auftraege",
    "art": "vorlage",
    "paket": "schlank",
-   "reihenfolge_im_paket": 7,
+   "reihenfolge_im_paket": 8,
    "pakete": [
     "schlank",
     "mittel",
@@ -295,7 +334,12 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "verweis",
+   "grundregeln_bezug": {
+    "art": "verweis",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 4.3 Fünf Zeilen für einen guten Auftrag",
@@ -309,7 +353,7 @@
    "kategorie": "werkzeuge",
    "art": "regel",
    "paket": "schlank",
-   "reihenfolge_im_paket": 8,
+   "reihenfolge_im_paket": 9,
    "pakete": [
     "schlank",
     "mittel",
@@ -324,7 +368,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot, als Hausregel für alle Bots",
    "band": 2,
    "quelle": "Band 2, Abschnitt 6.3 Die Lesetreppe",
@@ -338,7 +382,7 @@
    "kategorie": "qualitaet",
    "art": "regel",
    "paket": "schlank",
-   "reihenfolge_im_paket": 9,
+   "reihenfolge_im_paket": 10,
    "pakete": [
     "schlank",
     "mittel",
@@ -356,7 +400,7 @@
     "b2-k8-1"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 8.3 Fünf rote Linien, die Ihr Bot nicht überschreiten darf (wenn Sie es so einrichten)",
@@ -365,12 +409,41 @@
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k8-2"
   },
   {
+   "id": "grundregeln-sparen-ausbau",
+   "titel": "Grundregeln Sparen – Ausbau",
+   "kategorie": "grundregeln",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 1,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "Sparsamkeit",
+    "Effizienz"
+   ],
+   "aufwand": "mittel",
+   "risiko": "niedrig bis mittel",
+   "aendert": "ergänzt eine Regel im Profil oder in den Hausregeln",
+   "bots": "an jeden Bot einzeln (ein Bot genügt)",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "an Ihren Hauptbot und an jeden Bot, der selbstständig arbeitet",
+   "band": 2,
+   "quelle": "Band 2, Vorwort (Regeln 6 und 10 der zwölf Grundregeln)",
+   "wann": "Wenn Sie nach den Kernregeln weitergehen wollen: zwei Regeln, die Skripte, Ordner und Routinen berühren (Skripte statt Lesen, Routinen vor dem Anlegen prüfen). Dafür legt der Bot einen Ordner für Skripte an.",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/grundregeln/grundregeln-sparen-ausbau.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#grundregeln-sparen-ausbau"
+  },
+  {
    "id": "b2-k2-1",
    "titel": "Misten Sie Fachregeln aus dem Profil des Hauptbots aus",
    "kategorie": "profile",
    "art": "bericht",
    "paket": "mittel",
-   "reihenfolge_im_paket": 1,
+   "reihenfolge_im_paket": 2,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -384,7 +457,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 2.4 Den Hauptbot schlank halten",
@@ -398,7 +471,7 @@
    "kategorie": "profile",
    "art": "bericht",
    "paket": "mittel",
-   "reihenfolge_im_paket": 2,
+   "reihenfolge_im_paket": 3,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -412,7 +485,7 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an jeden Bot, den Sie vermessen, einzeln",
    "band": 2,
    "quelle": "Band 2, Abschnitt 3.2 Was in der Akte liegt und warum es zählt",
@@ -423,34 +496,6 @@
   {
    "id": "b2-k3-6",
    "titel": "Prüfen Sie Ihre Routinen auf lange Verläufe",
-   "kategorie": "routinen",
-   "art": "bericht",
-   "paket": "mittel",
-   "reihenfolge_im_paket": 3,
-   "pakete": [
-    "mittel",
-    "vollumfaenglich"
-   ],
-   "nutzen": [
-    "Sparsamkeit"
-   ],
-   "aufwand": "klein",
-   "risiko": "niedrig",
-   "aendert": "nur lesen und berichten, ändert nichts",
-   "bots": "passt auch mit einem Bot",
-   "voraussetzungen": [],
-   "alternative_zu": null,
-   "im_startpaket": null,
-   "an_wen": "an Ihren Hauptbot",
-   "band": 2,
-   "quelle": "Band 2, Abschnitt 3.6 Weiterarbeiten oder frisch anfangen?",
-   "wann": "Wenn eine Routine in einem Bot mit langem Gesprächsverlauf läuft und in einen frischen Bot umziehen soll (Abschnitt 3.6).",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/routinen/b2-k3-6.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k3-6"
-  },
-  {
-   "id": "b2-k5-2",
-   "titel": "Wenden Sie die Ampel auf Ihre Routinen an",
    "kategorie": "routinen",
    "art": "bericht",
    "paket": "mittel",
@@ -466,11 +511,39 @@
    "risiko": "niedrig",
    "aendert": "nur lesen und berichten, ändert nichts",
    "bots": "passt auch mit einem Bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "an Ihren Hauptbot",
+   "band": 2,
+   "quelle": "Band 2, Abschnitt 3.6 Weiterarbeiten oder frisch anfangen?",
+   "wann": "Wenn eine Routine in einem Bot mit langem Gesprächsverlauf läuft und in einen frischen Bot umziehen soll (Abschnitt 3.6).",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/routinen/b2-k3-6.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k3-6"
+  },
+  {
+   "id": "b2-k5-2",
+   "titel": "Wenden Sie die Ampel auf Ihre Routinen an",
+   "kategorie": "routinen",
+   "art": "bericht",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 5,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "Sparsamkeit"
+   ],
+   "aufwand": "klein",
+   "risiko": "niedrig",
+   "aendert": "nur lesen und berichten, ändert nichts",
+   "bots": "passt auch mit einem Bot",
    "voraussetzungen": [
     "b2-k5-1"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 5.3 Fünf Stellschrauben für jede Routine",
@@ -484,7 +557,7 @@
    "kategorie": "profile",
    "art": "bericht",
    "paket": "mittel",
-   "reihenfolge_im_paket": 5,
+   "reihenfolge_im_paket": 6,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -498,7 +571,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": "b2-k3-2",
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 7.1 Die Länge meiner Profile",
@@ -512,7 +585,7 @@
    "kategorie": "profile",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 6,
+   "reihenfolge_im_paket": 7,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -526,7 +599,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 4.6 Regeln merken lassen",
@@ -540,7 +613,7 @@
    "kategorie": "werkzeuge",
    "art": "vorlage",
    "paket": "mittel",
-   "reihenfolge_im_paket": 7,
+   "reihenfolge_im_paket": 8,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -554,7 +627,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 7.3 Einen Skill anlegen",
@@ -568,7 +641,7 @@
    "kategorie": "qualitaet",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 8,
+   "reihenfolge_im_paket": 9,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -582,7 +655,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 8.6 Ihr Stichprobenplan",
@@ -596,7 +669,7 @@
    "kategorie": "werkzeuge",
    "art": "vorlage",
    "paket": "mittel",
-   "reihenfolge_im_paket": 9,
+   "reihenfolge_im_paket": 10,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -611,7 +684,13 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern",
+     "grundregeln-sicherheit"
+    ]
+   },
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 16.1 Apps anbinden: Connectoren und Plugins",
@@ -625,7 +704,7 @@
    "kategorie": "profile",
    "art": "vorlage",
    "paket": "mittel",
-   "reihenfolge_im_paket": 10,
+   "reihenfolge_im_paket": 11,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -639,7 +718,12 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -653,7 +737,7 @@
    "kategorie": "grundregeln",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 11,
+   "reihenfolge_im_paket": 12,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -668,7 +752,12 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -682,7 +771,7 @@
    "kategorie": "grundregeln",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 12,
+   "reihenfolge_im_paket": 13,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -698,7 +787,13 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern",
+     "grundregeln-sparen-ausbau"
+    ]
+   },
    "an_wen": "an Ihren Hauptbot, als Hausregel für alle Bots",
    "band": 2,
    "quelle": "Band 2, Abschnitt 1.1 Effizient zur Lösung: messen statt schätzen",
@@ -709,34 +804,6 @@
   {
    "id": "b2-k2-4",
    "titel": "Schärfen Sie das Profil Ihres Hauptbots",
-   "kategorie": "team",
-   "art": "regel",
-   "paket": "mittel",
-   "reihenfolge_im_paket": 13,
-   "pakete": [
-    "mittel",
-    "vollumfaenglich"
-   ],
-   "nutzen": [
-    "Sparsamkeit"
-   ],
-   "aufwand": "klein",
-   "risiko": "niedrig bis mittel",
-   "aendert": "ergänzt eine Regel im Profil oder in den Hausregeln",
-   "bots": "sinnvoll erst mit mehreren Bots",
-   "voraussetzungen": [],
-   "alternative_zu": null,
-   "im_startpaket": null,
-   "an_wen": "an Ihren Hauptbot",
-   "band": 2,
-   "quelle": "Band 2, Abschnitt 2.4 Den Hauptbot schlank halten",
-   "wann": "Wenn Ihr Hauptbot nur verteilen und berichten, aber keine Facharbeit machen soll (Abschnitt 2.4).",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/team/b2-k2-4.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k2-4"
-  },
-  {
-   "id": "b2-k2-5",
-   "titel": "Führen Sie die Regel gegen Pingpong ein",
    "kategorie": "team",
    "art": "regel",
    "paket": "mittel",
@@ -754,17 +821,17 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
-   "an_wen": "an jeden Bot, der mit anderen Bots arbeitet",
+   "grundregeln_bezug": null,
+   "an_wen": "an Ihren Hauptbot",
    "band": 2,
-   "quelle": "Band 2, Abschnitt 2.5 Pingpong zwischen Bots",
-   "wann": "Wenn Höflichkeiten und Zwischenmeldungen zwischen Ihren Bots unnötig Tokens verbrauchen (Abschnitt 2.5).",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/team/b2-k2-5.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k2-5"
+   "quelle": "Band 2, Abschnitt 2.4 Den Hauptbot schlank halten",
+   "wann": "Wenn Ihr Hauptbot nur verteilen und berichten, aber keine Facharbeit machen soll (Abschnitt 2.4).",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/team/b2-k2-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k2-4"
   },
   {
-   "id": "b2-k2-9",
-   "titel": "Hausregel: Helfer nur starten, wenn es sich lohnt",
+   "id": "b2-k2-5",
+   "titel": "Führen Sie die Regel gegen Pingpong ein",
    "kategorie": "team",
    "art": "regel",
    "paket": "mittel",
@@ -782,7 +849,40 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern"
+    ]
+   },
+   "an_wen": "an jeden Bot, der mit anderen Bots arbeitet",
+   "band": 2,
+   "quelle": "Band 2, Abschnitt 2.5 Pingpong zwischen Bots",
+   "wann": "Wenn Höflichkeiten und Zwischenmeldungen zwischen Ihren Bots unnötig Tokens verbrauchen (Abschnitt 2.5).",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/team/b2-k2-5.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k2-5"
+  },
+  {
+   "id": "b2-k2-9",
+   "titel": "Hausregel: Helfer nur starten, wenn es sich lohnt",
+   "kategorie": "team",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 16,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "Sparsamkeit"
+   ],
+   "aufwand": "klein",
+   "risiko": "niedrig bis mittel",
+   "aendert": "ergänzt eine Regel im Profil oder in den Hausregeln",
+   "bots": "sinnvoll erst mit mehreren Bots",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot, als Hausregel für alle Bots",
    "band": 2,
    "quelle": "Band 2, Abschnitt 2.8 Wann ein Helfer mehr kostet, als er spart",
@@ -796,7 +896,7 @@
    "kategorie": "profile",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 16,
+   "reihenfolge_im_paket": 17,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -812,7 +912,7 @@
     "b2-k3-2"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an jeden dieser Bots einzeln",
    "band": 2,
    "quelle": "Band 2, Abschnitt 3.3 Ein Zeichenbudget für Profil und Gedächtnis",
@@ -826,7 +926,7 @@
    "kategorie": "auftraege",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 17,
+   "reihenfolge_im_paket": 18,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -840,7 +940,12 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern"
+    ]
+   },
    "an_wen": "an jeden Bot einzeln",
    "band": 2,
    "quelle": "Band 2, Abschnitt 3.5 Zeiger statt Inhalte",
@@ -854,7 +959,7 @@
    "kategorie": "routinen",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 18,
+   "reihenfolge_im_paket": 19,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -868,7 +973,7 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, dem die Routine gehört",
    "band": 2,
    "quelle": "Band 2, Abschnitt 4.5 Ergebnis statt Rezept",
@@ -882,7 +987,7 @@
    "kategorie": "auftraege",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 19,
+   "reihenfolge_im_paket": 20,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -897,7 +1002,7 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an jeden Bot, der größere Aufträge bekommt",
    "band": 2,
    "quelle": "Band 2, Abschnitt 4.6 Plan zuerst",
@@ -911,7 +1016,7 @@
    "kategorie": "werkzeuge",
    "art": "vorlage",
    "paket": "mittel",
-   "reihenfolge_im_paket": 20,
+   "reihenfolge_im_paket": 21,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -926,7 +1031,7 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an jeden Bot, der regelmäßig mit Diensten arbeitet",
    "band": 2,
    "quelle": "Band 2, Abschnitt 6.5 Spickzettel und Fehlerlog",
@@ -940,7 +1045,7 @@
    "kategorie": "profile",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 21,
+   "reihenfolge_im_paket": 22,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -955,7 +1060,7 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 7.3 Welche Regel gehört wohin?",
@@ -969,7 +1074,7 @@
    "kategorie": "messen",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 22,
+   "reihenfolge_im_paket": 23,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -983,7 +1088,12 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-kern"
+    ]
+   },
    "an_wen": "an jeden berichtenden Bot einzeln",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.2 Baustein 1: die Sparzeile am Ende jeder Aufgabe; Anweisung 9.5",
@@ -997,7 +1107,7 @@
    "kategorie": "qualitaet",
    "art": "pruefung",
    "paket": "mittel",
-   "reihenfolge_im_paket": 23,
+   "reihenfolge_im_paket": 24,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1011,7 +1121,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, der die Aufgabe sonst erledigt",
    "band": 2,
    "quelle": "Band 2, Abschnitt 8.6 Die Gegenprobe",
@@ -1025,7 +1135,7 @@
    "kategorie": "team",
    "art": "skript",
    "paket": "mittel",
-   "reihenfolge_im_paket": 24,
+   "reihenfolge_im_paket": 25,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1039,7 +1149,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 2.6 Kommunikation zwischen Bots minimal halten",
@@ -1053,7 +1163,7 @@
    "kategorie": "team",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 25,
+   "reihenfolge_im_paket": 26,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1069,7 +1179,7 @@
     "b2-k2-3"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an jeden Fachbot einzeln, oder an den Hauptbot mit der Bitte, es den Fachbots weiterzugeben",
    "band": 2,
    "quelle": "Band 2, Abschnitt 2.6 Kommunikation zwischen Bots minimal halten",
@@ -1096,7 +1206,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 6.6 Lohnt sich ein Werkzeug? Der Break-even",
@@ -1123,7 +1233,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, der das Werkzeug benutzt",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.1 Bots, die an sich selbst arbeiten; Anweisung 9.1",
@@ -1150,7 +1260,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": "b2-k5-1",
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.1 Bots, die an sich selbst arbeiten; Anweisung 9.2",
@@ -1178,7 +1288,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.1 Bots, die an sich selbst arbeiten; Anweisung 9.4",
@@ -1205,7 +1315,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Und Sie?",
@@ -1232,7 +1342,12 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Die Sperre",
@@ -1259,7 +1374,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 5.6 Qualitätsprüfung durch den Oberbot",
@@ -1286,7 +1401,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 6.5 Der Regel-Abgleich",
@@ -1313,7 +1428,12 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": "teil",
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sparen-ausbau"
+    ]
+   },
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 7.4 Bots bauen sich eigene Werkzeuge",
@@ -1340,7 +1460,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 7.5 Die Probezeit",
@@ -1367,7 +1487,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, So bauen Sie es ein",
@@ -1394,7 +1514,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 10.1 Die Auftragsliste",
@@ -1421,7 +1541,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 10.2 Die Taskkarte",
@@ -1448,7 +1568,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 11.3 Arbeit statt nur Antwort",
@@ -1475,7 +1595,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 11.5 Zusagen merken und nachfassen",
@@ -1502,7 +1622,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 13.2 Wenn ein Bot hängen bleibt",
@@ -1529,7 +1649,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 14.3 Kriterien: was optimiert werden darf und was nicht",
@@ -1556,7 +1676,12 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": {
+    "art": "teil",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 15.2 Gruppenchats",
@@ -1583,7 +1708,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 17.6 Was überall gleich bleibt",
@@ -1612,7 +1737,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": "b2-k4-2",
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1639,7 +1764,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": "b2-k2-3",
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1666,7 +1791,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": "b2-k3-4",
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1693,7 +1818,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1720,7 +1845,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": "b2-k1-3",
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1747,7 +1872,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1774,7 +1899,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1801,7 +1926,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -1828,7 +1953,7 @@
    "bots": "sinnvoll erst mit mehreren Bots",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "in den Gruppenraum",
    "band": 2,
    "quelle": "Band 2, Abschnitt 2.7 Gruppenräume",
@@ -1855,7 +1980,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 4.4 Die ersten Tests",
@@ -1882,7 +2007,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 8.3 Der Screenshot-Check",
@@ -1909,7 +2034,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, So bauen Sie es ein",
@@ -1938,7 +2063,7 @@
     "b2-k5-2"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 5.7 Ihr eigener kleiner Wächter",
@@ -1965,7 +2090,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, der nur eine Auswahl liest",
    "band": 2,
    "quelle": "Band 2, Abschnitt 8.7 Eine Sperre gegen stilles Weglassen",
@@ -1994,7 +2119,7 @@
     "b2-k9-2"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.3 Baustein 2: sammeln statt sofort ändern; Anweisung 9.6",
@@ -2023,7 +2148,7 @@
     "b2-k9-3"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.4 Baustein 3: die wöchentliche Vorschlagsliste; Anweisung 9.7",
@@ -2053,7 +2178,7 @@
     "b2-k9-4"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an einen anderen Bot als den, der den Vorschlag gemacht hat",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.5 Fünf Fragen vor jeder Übernahme; Anweisung 9.8",
@@ -2080,7 +2205,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": "b2-k5-1",
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, 12.5 Wann sich Automatik lohnt",
@@ -2107,7 +2232,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "",
    "band": 1,
    "quelle": "Band 1, Anhang",
@@ -2136,7 +2261,7 @@
     "b2-k5-3"
    ],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, der das Skript gebaut hat; erst nach der Probezeit",
    "band": 2,
    "quelle": "Band 2, Abschnitt 5.7 Ihr eigener kleiner Wächter",
@@ -2164,7 +2289,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, der Ihre Aufträge ausführt",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.1 Bots, die an sich selbst arbeiten; Anweisung 9.3",
@@ -2191,7 +2316,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, mit dem Sie am meisten sprechen",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.7 Was ein Reibungs-Scan zusätzlich findet; Anweisung 9.9",
@@ -2218,7 +2343,7 @@
    "bots": "passt auch mit einem Bot",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an Ihren Updatebot oder an Ihren Hauptbot",
    "band": 2,
    "quelle": "Band 2, Abschnitt 9.10 Bots automatisch auf dem neuesten Stand halten; Anweisung 9.10",
@@ -2245,7 +2370,7 @@
    "bots": "an jeden Bot einzeln (ein Bot genügt)",
    "voraussetzungen": [],
    "alternative_zu": null,
-   "im_startpaket": null,
+   "grundregeln_bezug": null,
    "an_wen": "an den Bot, dessen Gedächtnis Sie aufräumen",
    "band": 2,
    "quelle": "Band 2, Abschnitt 7.5 Das Gedächtnis regelmäßig und sicher ausmisten",
@@ -2265,8 +2390,13 @@
     "mittel",
     "vollumfaenglich"
    ],
-   "hinweis": "im Startpaket enthalten: keine eigene Karte",
-   "im_startpaket": "voll",
+   "hinweis": "schon in den Grundregeln enthalten: keine eigene Karte",
+   "grundregeln_bezug": {
+    "art": "voll",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
    "band": 1,
    "quelle": "Band 1, 2.4 Vertrauen durch Prüfen",
    "wann": "Wenn Sie einen Bericht wollen, den Sie nachprüfen können, statt einer Meldung, der Sie glauben müssen (Abschnitt 2.4).",
@@ -2285,11 +2415,16 @@
     "mittel",
     "vollumfaenglich"
    ],
-   "hinweis": "im Startpaket enthalten: keine eigene Karte",
-   "im_startpaket": "voll",
+   "hinweis": "schon in den Grundregeln enthalten: keine eigene Karte",
+   "grundregeln_bezug": {
+    "art": "voll",
+    "bausteine": [
+     "grundregeln-sicherheit"
+    ]
+   },
    "band": 2,
    "quelle": "Band 2, Abschnitt 4.7 Die Zwei-Fehler-Regel",
-   "wann": "Wenn ein Bot nach zwei gleichen Fehlern aufhören und melden soll, statt weiter zu probieren. Die Regel steht schon im Startpaket (Abschnitt 4.7).",
+   "wann": "Wenn ein Bot nach zwei gleichen Fehlern aufhören und melden soll, statt weiter zu probieren. Die Regel steht schon im Baustein „Grundregeln Sicherheit“ (Abschnitt 4.7).",
    "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/grundregeln/b2-k4-1.md",
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k4-1"
   },
