@@ -25,6 +25,10 @@ a{color:#0b5a8a}
 button.copy{font:inherit;font-weight:600;background:#1f3a4d;color:#fff;border:0;border-radius:.5rem;padding:.7rem 1.1rem;min-height:2.75rem;cursor:pointer}
 button.copy.big{font-size:1.1rem;background:#2e7d5b;width:100%}
 button.copy.ok{background:#2e7d5b}
+header .autor{max-width:46rem;margin:.3rem auto 0;font-size:1rem;opacity:.9}
+.pakete{background:#fff8e6;border:2px solid #d9a400;border-radius:.6rem;padding:0 1rem 1rem;margin:1rem 0}
+.pkarten{display:grid;grid-template-columns:1fr;gap:.8rem}.pk{background:#fff;border:1px solid #d8d4ca;border-radius:.5rem;padding:.2rem .9rem .8rem}.pk h3{margin:.6rem 0 .3rem}
+.paketzeile{font-size:.8rem;color:#555;margin:.1rem 0 .4rem}.paketzeile span{white-space:normal}
 ol.startliste{margin:.2rem 0 .8rem;padding-left:1.3rem}ol.startliste .begleit{display:block;margin-top:.3rem;font-weight:400}
 nav ul{padding-left:1.1rem;margin:.3rem 0}nav li{margin:.25rem 0}
 details.b2hint{background:#fff;border:1px solid #d8d4ca;border-radius:.5rem;padding:.5rem .8rem;margin-bottom:1rem}
