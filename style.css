@@ -35,3 +35,10 @@ details.b2hint{background:#fff;border:1px solid #d8d4ca;border-radius:.5rem;padd
 details.b2hint summary{cursor:pointer;font-weight:600}
 footer{padding:1.5rem 1rem 3rem;font-size:.9rem;color:#444}
 @media (min-width:700px){h1{font-size:1.8rem}}
+
+.sprachknopf-zeile{margin:0;padding:.4rem .75rem;background:#1a5c44;text-align:center}
+.sprachknopf{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;box-sizing:border-box;min-height:44px;padding:.55rem 1.15rem;font:inherit;font-weight:700;font-size:1.05rem;line-height:1.2;color:#fff;background:#2e7d5b;border-radius:.5rem;text-decoration:none}
+.sprachknopf:link,.sprachknopf:visited{color:#fff}
+.sprachknopf:hover,.sprachknopf:focus{background:#246348;color:#fff}
+.sprachknopf:focus{outline:2px solid #fff;outline-offset:2px}
+.sprachknopf-badge{display:inline-block;flex:none;background:#fff;color:#1f3a4d;font-size:.72rem;font-weight:800;letter-spacing:.05em;padding:.18rem .38rem;border-radius:.22rem;line-height:1}
