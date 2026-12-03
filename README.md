@@ -12,13 +12,9 @@ Webseite zum Kopieren: https://daholl92.github.io/grok-bot-ratgeber-anweisungen/
 
 ## Schnellstart: Ihr Bot macht die Auswahl
 
-Sagen Sie Ihrem Bot einen dieser Sätze:
+Sagen Sie Ihrem Bot diesen Satz:
 
 > Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/BOT-START.md und bearbeite für mich das Paket Schlank. Prüfe zuerst, was mein System schon hat, wähle selbst aus, was mir etwas bringt, und mach mir dann der Reihe nach gut erklärte Vorschlagskarten. Baue nichts ohne mein Ja ein.
-
-Wenn Ihr Bot Webseiten suchen kann, genügt auch dieser Satz, ganz ohne Adresse:
-
-> Suche auf GitHub nach dem Repository „grok-bot-ratgeber-anweisungen“ von David Hollmer (Benutzer daholl92, Grok-Bot-Ratgeber), lies dort die Datei BOT-START.md und integriere bei uns das Paket Schlank. Prüfe zuerst, was mein System schon hat, mach mir der Reihe nach gut erklärte Vorschlagskarten und baue nichts ohne mein Ja ein.
 
 Ersetzen Sie „Schlank“ durch „Mittel“ oder „Vollumfänglich“, wenn Sie ein anderes Paket möchten. Der Bot prüft zuerst sein eigenes System, wählt aus, was ihm davon etwas bringt, und macht Ihnen der Reihe nach gut erklärte Vorschlagskarten mit „Ja“, „Nein“ oder „Später“. Ohne Ihre Zustimmung baut er nichts ein.
 
