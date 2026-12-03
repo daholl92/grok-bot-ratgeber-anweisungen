@@ -20,7 +20,8 @@ Verbrauch messen, Sparzeilen sammeln, Einsparungen belegen und prüfen.
 
 - [Vorlage 8: Zeitprotokoll (Kapitel 10)](messen/b1-anhang-8.md) (Vollumfänglich)
 - [Legen Sie Ihr automatisches Messprotokoll an](messen/b2-k1-1.md) (Schlank)
-- [Lassen Sie sich die Akte Ihres Hauptbots zeigen](messen/b2-k1-2.md) (Schlank)
+- [Richten Sie ein vollständiges Taskkartensystem ein](messen/b2-k1-2.md) (Mittel)
+- [Lassen Sie sich die Akte Ihres Hauptbots zeigen](messen/b2-k1-4.md) (Schlank)
 - [Sparzeile am Ende jedes Berichts](messen/b2-k9-2.md) (Mittel)
 - [Sammeldatei per Skript](messen/b2-k9-3.md) (Vollumfänglich)
 - [Wochenliste der Sparvorschläge, nur berichten](messen/b2-k9-4.md) (Vollumfänglich)

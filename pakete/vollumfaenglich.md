@@ -6,7 +6,7 @@ Dieses Paket enthält zuerst alles aus [Schlank](schlank.md) und [Mittel](mittel
 
 Hinweise für den Bot: Ablauf und Kartenformat stehen in [BOT-START.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/BOT-START.md). Schlage nur Bausteine vor, die zum System deines Menschen passen. Die Reihenfolge der Liste geht von „nur lesen“ zu „baut etwas“ und beachtet die Voraussetzungen.
 
-Neue Bausteine in diesem Paket: 43. Gesamtzahl Bausteine bis einschließlich dieses Pakets: 79.
+Neue Bausteine in diesem Paket: 43. Gesamtzahl Bausteine bis einschließlich dieses Pakets: 80.
 
 | Nr. | Baustein (Link) | ID | Kategorie | Nutzen | Aufwand | Risiko | Hinweise |
 |---|---|---|---|---|---|---|---|

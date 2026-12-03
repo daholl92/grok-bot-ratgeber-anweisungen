@@ -17,8 +17,8 @@
     "schlank"
    ],
    "liste": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md",
-   "neue_bausteine": 26,
-   "bausteine_gesamt": 36
+   "neue_bausteine": 27,
+   "bausteine_gesamt": 37
   },
   "vollumfaenglich": {
    "name": "Vollumfänglich",
@@ -29,7 +29,7 @@
    ],
    "liste": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md",
    "neue_bausteine": 43,
-   "bausteine_gesamt": 79
+   "bausteine_gesamt": 80
   }
  },
  "kategorien": [
@@ -192,7 +192,7 @@
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-1"
   },
   {
-   "id": "b2-k1-2",
+   "id": "b2-k1-4",
    "titel": "Lassen Sie sich die Akte Ihres Hauptbots zeigen",
    "kategorie": "messen",
    "art": "bericht",
@@ -216,10 +216,10 @@
    "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
-   "quelle": "Band 2, Abschnitt 1.2 Die Akte",
-   "wann": "Wenn Sie einmalig sehen wollen, was Ihr Bot bei jedem Aufruf als Hintergrund mitliest: Profil, Gedächtnis, Werkzeuge und Verlauf (Abschnitt 1.2).",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/messen/b2-k1-2.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-2"
+   "quelle": "Band 2, Abschnitt 1.3 Die Akte",
+   "wann": "Wenn Sie einmalig sehen wollen, was Ihr Bot bei jedem Aufruf als Hintergrund mitliest: Profil, Gedächtnis, Werkzeuge und Verlauf (Abschnitt 1.3).",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/messen/b2-k1-4.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-4"
   },
   {
    "id": "b2-k5-1",
@@ -802,12 +802,40 @@
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-3"
   },
   {
+   "id": "b2-k1-2",
+   "titel": "Richten Sie ein vollständiges Taskkartensystem ein",
+   "kategorie": "messen",
+   "art": "regel",
+   "paket": "mittel",
+   "reihenfolge_im_paket": 14,
+   "pakete": [
+    "mittel",
+    "vollumfaenglich"
+   ],
+   "nutzen": [
+    "Überblick"
+   ],
+   "aufwand": "groß",
+   "risiko": "mittel",
+   "aendert": "legt Regeln, Werkzeug und Ordner an",
+   "bots": "passt auch mit einem Bot",
+   "voraussetzungen": [],
+   "alternative_zu": null,
+   "grundregeln_bezug": null,
+   "an_wen": "an Ihren Hauptbot",
+   "band": 2,
+   "quelle": "Band 2, Abschnitt 1.2 Die Taskkarte: Übersicht, nicht Sparmaßnahme",
+   "wann": "Ihr Zweck ist Übersicht. Sie selbst und Ihr Hauptbot sollen auf einen Blick sehen, welche Aufträge laufen, welche feststecken und welche deutlich mehr Zeit oder Verbrauch kosten als vorgesehen war.",
+   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/messen/b2-k1-2.md",
+   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-2"
+  },
+  {
    "id": "b2-k2-4",
    "titel": "Schärfen Sie das Profil Ihres Hauptbots",
    "kategorie": "team",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 14,
+   "reihenfolge_im_paket": 15,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -835,7 +863,7 @@
    "kategorie": "team",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 15,
+   "reihenfolge_im_paket": 16,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -868,7 +896,7 @@
    "kategorie": "team",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 16,
+   "reihenfolge_im_paket": 17,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -896,7 +924,7 @@
    "kategorie": "profile",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 17,
+   "reihenfolge_im_paket": 18,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -926,7 +954,7 @@
    "kategorie": "auftraege",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 18,
+   "reihenfolge_im_paket": 19,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -959,7 +987,7 @@
    "kategorie": "routinen",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 19,
+   "reihenfolge_im_paket": 20,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -987,7 +1015,7 @@
    "kategorie": "auftraege",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 20,
+   "reihenfolge_im_paket": 21,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1016,7 +1044,7 @@
    "kategorie": "werkzeuge",
    "art": "vorlage",
    "paket": "mittel",
-   "reihenfolge_im_paket": 21,
+   "reihenfolge_im_paket": 22,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1045,7 +1073,7 @@
    "kategorie": "profile",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 22,
+   "reihenfolge_im_paket": 23,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1074,7 +1102,7 @@
    "kategorie": "messen",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 23,
+   "reihenfolge_im_paket": 24,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1107,7 +1135,7 @@
    "kategorie": "qualitaet",
    "art": "pruefung",
    "paket": "mittel",
-   "reihenfolge_im_paket": 24,
+   "reihenfolge_im_paket": 25,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1135,7 +1163,7 @@
    "kategorie": "team",
    "art": "skript",
    "paket": "mittel",
-   "reihenfolge_im_paket": 25,
+   "reihenfolge_im_paket": 26,
    "pakete": [
     "mittel",
     "vollumfaenglich"
@@ -1163,7 +1191,7 @@
    "kategorie": "team",
    "art": "regel",
    "paket": "mittel",
-   "reihenfolge_im_paket": 26,
+   "reihenfolge_im_paket": 27,
    "pakete": [
     "mittel",
     "vollumfaenglich"

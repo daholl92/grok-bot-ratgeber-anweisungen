@@ -23,8 +23,8 @@ Ersetzen Sie „Schlank“ durch „Mittel“ oder „Vollumfänglich“, wenn S
 | Paket | Inhalt | Bausteine |
 |---|---|---|
 | [Schlank](pakete/schlank.md) | nur das Wichtigste: Grundregeln für Sicherheit und die wichtigsten Sparregeln sowie wenige weitere Bausteine mit großem Nutzen und kleinem Risiko | bis zu 10 |
-| [Mittel](pakete/mittel.md) | ziemlich gründliche Optimierung, enthält Schlank | bis zu 36 |
-| [Vollumfänglich](pakete/vollumfaenglich.md) | alles Sinnvolle, enthält Mittel und Schlank, danach weitere Vorschläge | bis zu 79 |
+| [Mittel](pakete/mittel.md) | ziemlich gründliche Optimierung, enthält Schlank | bis zu 37 |
+| [Vollumfänglich](pakete/vollumfaenglich.md) | alles Sinnvolle, enthält Mittel und Schlank, danach weitere Vorschläge | bis zu 80 |
 
 Der Bot schlägt nur vor, was zu Ihrem System passt. Zusätzlich gibt es 26 Beispiele, Gegenbeispiele und Übungen aus den Büchern, die in keinem Paket stehen und nur zum Verstehen da sind.
 
