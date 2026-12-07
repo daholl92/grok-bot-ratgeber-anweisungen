@@ -7,7 +7,7 @@ Webseite zum Kopieren: https://daholl92.github.io/grok-bot-ratgeber-anweisungen/
 ## Die Bücher
 
 - Band 1: „Der ultimative Grok-Bot-Ratgeber – Wie Sie spielend leicht eine ganze KI-Armee für sich arbeiten lassen“: [bei Amazon ansehen](https://www.amazon.de/dp/B0HNDFJNBC)
-- Band 2: „Der ultimative Grok-Bot-Ratgeber, Band 2 – Wie Sie mit deutlich weniger Tokens mehr Leistung aus Ihrer KI-Armee herausholen“: erscheint in Kürze, der Link folgt hier, sobald das Buch veröffentlicht ist.
+- Band 2: „Der ultimative Grok-Bot-Ratgeber – Wie Sie mit deutlich weniger Tokens mehr Leistung aus Ihrer KI-Armee herausholen“: [bei Amazon ansehen](https://www.amazon.de/dp/B0HTX6MWGS)
 <!-- Platzhalter Band 2: Amazon-Link hier einsetzen, sobald das Buch veröffentlicht ist, zum Beispiel: [bei Amazon ansehen](https://www.amazon.de/dp/…) -->
 
 ## Schnellstart: Ihr Bot macht die Auswahl
