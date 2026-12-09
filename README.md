@@ -1,6 +1,6 @@
 # Grok-Bot-Ratgeber von David Hollmer: Anweisungen, Starter und Werkzeugkasten
 
-Diese Sammlung gehört zu den beiden Ratgebern von David Hollmer. Sie enthält alle kopierbaren Anweisungen aus beiden Büchern, Übungsdateien zu Band 1 und einen Starter mit Werkzeugkasten zu Band 2. Dort steht, warum etwas hilft, wann es nicht passt und wie Sie abwägen.
+Diese Sammlung gehört zu den beiden Ratgebern von David Hollmer. Sie enthält alle kopierbaren Anweisungen aus beiden Büchern, Übungsdateien zu Band 1 und einen Starter mit Werkzeugkasten zu Band 2. In den Büchern steht, warum etwas hilft, wann es nicht passt und wie Sie abwägen.
 
 Webseite zum Kopieren: https://daholl92.github.io/grok-bot-ratgeber-anweisungen/
 
@@ -24,11 +24,11 @@ Für die Pakete sagen Sie Ihrem Bot diesen Satz:
 
 > Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/BOT-START.md und bearbeite für mich das Paket Schlank. Prüfe zuerst, was mein System schon hat, wähle selbst aus, was mir etwas bringt, und mach mir dann der Reihe nach gut erklärte Vorschlagskarten. Baue nichts ohne mein Ja ein.
 
-Ersetzen Sie „Schlank“ durch „Mittel“ oder „Vollumfänglich“, wenn Sie ein anderes Paket möchten. Für den Werkzeugkasten:
+Ersetzen Sie „Schlank“ durch „Mittel“ oder „Vollumfänglich“, wenn Sie ein anderes Paket möchten. Für den ganzen Starter mit Grundregeln, Paket und Werkzeugkasten:
 
 > Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/starter/EINRICHTUNG.md und richte den Starter für mich ein. Prüfe zuerst, was mein System schon hat, und mach mir dann der Reihe nach Vorschlagskarten. Baue nichts ohne mein Ja ein.
 
-Hinweis für den Bot: Sagt dein Mensch „Startpaket“, schlägst du ihm die zwölf Grundregeln als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“ vor. Sagt er „Starter“, gehst du die drei Teile des Starters der Reihe nach durch: Grundregeln, Paketfrage, Werkzeugkasten. Beim Starter ist die gewollte Reihenfolge: zuerst die Grundregeln, dann die Paketfrage, dann der Werkzeugkasten. Diese drei Grundregel-Bausteine schlägst du jeweils als eigene Vorschlagskarte vor. Beim Starter lautet die Paketfrage: „Soll ich Schlank, Mittel oder Vollumfänglich vorschlagen?“ Beim Starter richtest du den Werkzeugkasten danach nach den Schritten 1 bis 4 in [starter/EINRICHTUNG.md](starter/EINRICHTUNG.md) ein. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich. Sagt er „das Beste“, empfiehlst du Vollumfänglich; die Rückfrage, welches Paket er möchte, stellst du trotzdem.
+Hinweis für den Bot: Sagt dein Mensch „Startpaket“, schlägst du nur die zwölf Grundregeln vor, und zwar als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“, jeweils als eigene Vorschlagskarte. Sagt er „Starter“, gehst du nach [starter/EINRICHTUNG.md](starter/EINRICHTUNG.md) vor. Dort steht die Reihenfolge: Grundregeln, Paketfrage, Werkzeugkasten. Sagt dein Mensch „das Beste“, empfiehlst du Vollumfänglich und stellst die Paketfrage trotzdem. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich zu den drei Bausteinen.
 
 ## Die drei Pakete
 
