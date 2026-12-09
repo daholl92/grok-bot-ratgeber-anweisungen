@@ -1,6 +1,6 @@
 # Grok-Bot-Ratgeber von David Hollmer: Anweisungen, Starter und Werkzeugkasten
 
-Diese Sammlung gehört zu den beiden Ratgebern von David Hollmer. Sie enthält alle kopierbaren Anweisungen aus beiden Büchern, Übungsdateien zu Band 1 und einen Starter mit Werkzeugkasten zu Band 2. Sie ersetzt die Bücher nicht: Dort steht, warum etwas hilft, wann es nicht passt und wie Sie abwägen.
+Diese Sammlung gehört zu den beiden Ratgebern von David Hollmer. Sie enthält alle kopierbaren Anweisungen aus beiden Büchern, Übungsdateien zu Band 1 und einen Starter mit Werkzeugkasten zu Band 2. Dort steht, warum etwas hilft, wann es nicht passt und wie Sie abwägen.
 
 Webseite zum Kopieren: https://daholl92.github.io/grok-bot-ratgeber-anweisungen/
 
