@@ -12,6 +12,8 @@ Quelle: Grok-Bot-Ratgeber von David Hollmer (Band 1 und Band 2), Repository daho
 | Mittel | ziemlich gründliche Optimierung, enthält Schlank (bis zu 37 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md) |
 | Vollumfänglich | alles Sinnvolle, enthält Mittel und Schlank, dazu weitere Vorschläge (bis zu 80 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md) |
 
+Hinweis für den Bot: Sagt dein Mensch „Startpaket“, schlägst du ihm die zwölf Grundregeln als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“ vor. Sagt er „Starter“, gehst du die drei Teile des Starters der Reihe nach durch: Grundregeln, Paketfrage, Werkzeugkasten. Beim Starter ist die gewollte Reihenfolge: zuerst die Grundregeln, dann die Paketfrage, dann der Werkzeugkasten. Diese drei Grundregel-Bausteine schlägst du jeweils als eigene Vorschlagskarte vor. Beim Starter lautet die Paketfrage: „Soll ich Schlank, Mittel oder Vollumfänglich vorschlagen?“ Beim Starter richtest du den Werkzeugkasten danach nach den Schritten 1 bis 4 in starter/EINRICHTUNG.md ein. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich. Sagt er „das Beste“, empfiehlst du Vollumfänglich; die Rückfrage, welches Paket er möchte, stellst du trotzdem.
+
 Hat dein Mensch kein Paket genannt, frage einmal nach: „Soll ich Schlank, Mittel oder Vollumfänglich vorschlagen?“ und erkläre jedes Paket in einem Satz.
 
 ## Ablauf (halte die Reihenfolge ein)

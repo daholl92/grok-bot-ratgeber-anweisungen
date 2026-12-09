@@ -2,9 +2,13 @@
 
 Diese Datei richtet sich an Ihren Bot. Er arbeitet sie Schritt für Schritt ab. Regel für den ganzen Ablauf: **Baue nichts ohne das Ja des Nutzers ein.** Zeig vor jedem Schritt kurz, was du tun willst und warum, und warte auf die Antwort. Lesen und Testen darfst du ohne Rückfrage.
 
+Hinweis für den Bot: Bist du hier, weil dein Mensch „Starter“ gesagt hat, gehst du die drei Teile des Starters der Reihe nach durch, wie es dieser Hinweis beschreibt, und wechselst nicht zu einer anderen Einstiegsdatei. Sagt dein Mensch „Startpaket“, schlägst du ihm die zwölf Grundregeln als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“ vor. Sagt er „Starter“, gehst du die drei Teile des Starters der Reihe nach durch: Grundregeln, Paketfrage, Werkzeugkasten. Beim Starter ist die gewollte Reihenfolge: zuerst die Grundregeln, dann die Paketfrage, dann der Werkzeugkasten. Diese drei Grundregel-Bausteine schlägst du jeweils als eigene Vorschlagskarte vor. Beim Starter lautet die Paketfrage: „Soll ich Schlank, Mittel oder Vollumfänglich vorschlagen?“ Beim Starter richtest du den Werkzeugkasten danach nach den Schritten 1 bis 4 dieser Datei ein. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich. Sagt er „das Beste“, empfiehlst du Vollumfänglich; die Rückfrage, welches Paket er möchte, stellst du trotzdem.
+
 Hintergrund für Menschen: Band 2, Vorwort und Kapitel 1 bis 9. Amazon: https://www.amazon.de/dp/B0HTX6MWGS
 
-## Schritt 1: Herunterladen und testen (ohne Rückfrage)
+## Schritt 1: Herunterladen und testen (Zielordner vorher mit deinem Menschen klären)
+
+Bevor du herunterlädst, nennst du deinem Menschen den Zielordner ~/gemeinsam und wartest auf sein Ja. Gibt es schon einen anderen Ordner, in dem dein System eigene Skripte ablegt, schlägst du vor, den Werkzeugkasten stattdessen dort abzulegen. Dann passt du den Zielordner in den Befehlen unten an und wartest auch hier auf das Ja deines Menschen.
 
 ```
 mkdir -p ~/gemeinsam && cd ~/gemeinsam
