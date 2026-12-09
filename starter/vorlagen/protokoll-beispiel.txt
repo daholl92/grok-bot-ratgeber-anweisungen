@@ -1,0 +1,4 @@
+26.11. 07:02 | Recherche | Marktbericht Frühjahr | START | – | Auftrag angenommen, Suche beginnt
+26.11. 07:18 | Recherche | Marktbericht Frühjahr | FORTSCHRITT | – | Zwölf Quellen gesichtet, Liste in gemeinsam/recherche/quellen-fruehjahr.md
+26.11. 07:41 | Recherche | Marktbericht Frühjahr | FERTIG | 100 % | Bericht in gemeinsam/recherche/markt-fruehjahr.md
+26.11. 09:41 | Texter | Produktseite überarbeiten | FRAGE | – | Welche Preisstufe soll in den Text, siehe gemeinsam/texte/produktseite-entwurf.md

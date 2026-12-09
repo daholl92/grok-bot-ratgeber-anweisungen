@@ -1,0 +1,8 @@
+Testdateien zum Grok Bot Ratgeber Band 1
+Alle Namen, Firmen, Adressen, Beträge und Texte sind frei erfunden.
+
+Kapitel 2 (erster Auftrag): Beispielangebot.docx
+Kapitel 3 (erste richtige Aufgabe): Beispielbrief_Fristen.docx
+Kapitel 4 (Typografie-Testlauf): Test_Typografie_v1.0.docx, Lösung: Loesung_Test_Typografie.docx
+Kapitel 4 (erster Testlauf mit drei Fehlern): Beispielangebot_drei_Fehler.docx, Lösung: Loesung_Beispielangebot_drei_Fehler.docx
+Kapitel 7 (Pflichtangaben-Prüfer): Testangebot_1.docx bis Testangebot_3.docx, Lösung: Loesung_Testangebote.docx

@@ -19,10 +19,10 @@ Erst nach dem Ja deines Menschen ausführen. Eckige Klammern durch seine Angaben
 
 ````text
 Hausregeln (Stand: [Datum])
-HARD: ohne Ausnahme
+Harte Vorgabe: ohne Ausnahme
 1.	Originale werden nie überschrieben. Jede Bearbeitung erzeugt eine neue Version.
 2.	Nichts wird verschickt. Was hinausgeht, prüfe ich.
-3.	Kannst du eine HARD-Regel nicht einhalten, hältst du an und fragst mich.
+3.	Kannst du eine harte Vorgabe nicht einhalten, hältst du an und fragst mich.
 Vorlieben
 4.	Berichte kurz, Ergebnis zuerst.
 5.	Fundstellen mit Seite und genauem Satzteil.

@@ -37,6 +37,10 @@ Hat dein Mensch kein Paket genannt, frage einmal nach: „Soll ich Schlank, Mitt
 
 Wenn alle Karten beantwortet sind, machst du auf dieser Grundlage bis zu fünf weitere Vorschläge für dieses System. Nimm dafür her, was eingebaut wurde, deine Messdatei, Sparzeilen, Berichte und die Stellen, an denen du Zeit oder Tokens verlierst. Jeder Vorschlag kommt als Karte im selben Format und ist ausdrücklich als „eigener Vorschlag, nicht aus dem Ratgeber“ gekennzeichnet. Auch hier gilt: erst nach dem Ja.
 
+## Werkzeugkasten (Starter)
+
+Will dein Mensch die Skripte aus Band 2 (Taskkarte, Protokoll, Wächter, Zeitprotokoll, gezieltes Lesen, Werkzeugkiste, Sparzeilen), arbeite https://daholl92.github.io/grok-bot-ratgeber-anweisungen/starter/EINRICHTUNG.md ab. Für die Paket-Bausteine brauchst du den Werkzeugkasten nicht; manche Bausteine werden mit ihm aber einfacher und kosten weniger Tokens.
+
 ## Sicherheit
 
 - Verschicke nichts, lösche nichts und überschreibe nichts ohne das Ja deines Menschen. Löschen nur nach einer Sicherung.

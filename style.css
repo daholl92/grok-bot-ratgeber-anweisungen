@@ -42,3 +42,5 @@ footer{padding:1.5rem 1rem 3rem;font-size:.9rem;color:#444}
 .sprachknopf:hover,.sprachknopf:focus{background:#246348;color:#fff}
 .sprachknopf:focus{outline:2px solid #fff;outline-offset:2px}
 .sprachknopf-badge{display:inline-block;flex:none;background:#fff;color:#1f3a4d;font-size:.72rem;font-weight:800;letter-spacing:.05em;padding:.18rem .38rem;border-radius:.22rem;line-height:1}
+
+.tutorial{background:#f4f8f4;border-left:4px solid #2e7d5b;padding:.7rem .9rem;margin:1rem 0}.tutorial ol{margin:.4rem 0 0 1.2rem;padding:0}.tutorial li{margin:.35rem 0}.kapintro{background:#f3f3f3;padding:.6rem .8rem;border-radius:.4rem;color:#111}.kapintro .mehr{display:block;margin-top:.3rem}.starter{border:2px solid #2f6db5;border-radius:.5rem;padding:.8rem 1rem;margin:1rem 0}.werkzeugkasten{background:#eef4fb;padding:.6rem .8rem;border-radius:.4rem;margin:.8rem 0}.tdtab{border-collapse:collapse;width:100%;table-layout:fixed;margin:.6rem 0}.tdtab td{overflow-wrap:anywhere;font-size:.95em}.tdtab th,.tdtab td{border:1px solid #999;padding:.35rem .5rem;text-align:left;vertical-align:top}

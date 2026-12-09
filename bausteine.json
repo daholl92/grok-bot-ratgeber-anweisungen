@@ -306,7 +306,7 @@
    "grundregeln_bezug": null,
    "an_wen": "an jeden Bot, der Arbeit übergibt",
    "band": 2,
-   "quelle": "Band 2, Abschnitt 3.4 Briefe statt Chats",
+   "quelle": "Band 2, Abschnitt 3.4 Kurze „Briefe“ statt Chats",
    "wann": "Wenn Bots Arbeit übergeben und dabei nur kurze Briefe statt ganzer Gesprächsverläufe weitergeben sollen (Abschnitt 3.4).",
    "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/auftraege/b2-k3-4.md",
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k3-4"
@@ -824,7 +824,7 @@
    "grundregeln_bezug": null,
    "an_wen": "an Ihren Hauptbot",
    "band": 2,
-   "quelle": "Band 2, Abschnitt 1.2 Die Taskkarte: Übersicht, nicht Sparmaßnahme",
+   "quelle": "Band 2, Abschnitt 1.2 Die Taskkarte: Übersicht und indirekte Sparmaßnahme",
    "wann": "Ihr Zweck ist Übersicht. Sie selbst und Ihr Hauptbot sollen auf einen Blick sehen, welche Aufträge laufen, welche feststecken und welche deutlich mehr Zeit oder Verbrauch kosten als vorgesehen war.",
    "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/messen/b2-k1-2.md",
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b2-k1-2"
@@ -2486,7 +2486,7 @@
   },
   {
    "id": "b1-k3-1",
-   "titel": "Machen Sie es gleich: Ihre erste Nachricht",
+   "titel": "Machen Sie es gleich: Ihre erste richtige Aufgabe",
    "kategorie": "lernen",
    "art": "uebung",
    "paket": null,
@@ -2494,7 +2494,7 @@
    "hinweis": "Lernmaterial: in keinem Paket",
    "variante_von": null,
    "band": 1,
-   "quelle": "Band 1, Schritt 5: Die erste Nachricht",
+   "quelle": "Band 1, Schritt 5: Die erste richtige Aufgabe",
    "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/lernen/b1-k3-1.md",
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b1-k3-1"
   },
@@ -2570,7 +2570,7 @@
   },
   {
    "id": "b1-k4-3",
-   "titel": "Machen Sie es gleich: Ihre erste Anweisung",
+   "titel": "Machen Sie es gleich: Ihre erste individuelle Anweisung",
    "kategorie": "lernen",
    "art": "uebung",
    "paket": null,
@@ -2595,34 +2595,6 @@
    "quelle": "Band 1, 4.3 Profil und Beschreibung: dem Bot eine Rolle geben",
    "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/lernen/b1-k4-4.md",
    "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b1-k4-4"
-  },
-  {
-   "id": "b1-k4-6",
-   "titel": "Musterkorrektur",
-   "kategorie": "lernen",
-   "art": "uebung",
-   "paket": null,
-   "pakete": [],
-   "hinweis": "Lernmaterial: in keinem Paket",
-   "variante_von": null,
-   "band": 1,
-   "quelle": "Band 1, 4.5 Korrigieren statt neu anfangen",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/lernen/b1-k4-6.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b1-k4-6"
-  },
-  {
-   "id": "b1-k4-8",
-   "titel": "Machen Sie es gleich: Die erste Regel ins Gedächtnis",
-   "kategorie": "lernen",
-   "art": "uebung",
-   "paket": null,
-   "pakete": [],
-   "hinweis": "Lernmaterial: in keinem Paket",
-   "variante_von": null,
-   "band": 1,
-   "quelle": "Band 1, 4.6 Regeln merken lassen",
-   "url": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/bausteine/lernen/b1-k4-8.md",
-   "anker": "https://daholl92.github.io/grok-bot-ratgeber-anweisungen/#b1-k4-8"
   },
   {
    "id": "b1-k5-2",
