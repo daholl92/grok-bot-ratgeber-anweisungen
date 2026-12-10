@@ -7,7 +7,7 @@ Warum das so ist und wie die Teile zusammenspielen, steht im Buch. Hier finden S
 - Band 1: „Der ultimative Grok-Bot-Ratgeber: Wie Sie spielend leicht eine ganze KI-Armee für sich arbeiten lassen“ ([bei Amazon](https://www.amazon.de/dp/B0HNDFJNBC))
 - Band 2: „Der ultimative Grok Bot Ratgeber: Wie Sie mit deutlich weniger Token mehr Leistung aus Ihrer KI-Armee herausholen“ ([Taschenbuch bei Amazon](https://www.amazon.de/dp/B0HTX6MWGS))
 
-Läuft bei Ihrem Bot schon etwas, zum Beispiel eine Karte, ein Protokoll oder ein Wächter? Dann führt der Bot nichts doppelt ein, sondern erweitert das Vorhandene. Das steht im Abschnitt „Wenn bei dir schon etwas läuft“ in [EINRICHTUNG.md](EINRICHTUNG.md).
+Läuft bei Ihrem Bot schon etwas, zum Beispiel eine Karte, ein Protokoll oder ein Wächter? Dann ersetzt der Bot nichts und führt nichts doppelt ein, sondern warnt Sie, zeigt Ihnen, was er gefunden hat, und schlägt einen Plan vor, wie beides zusammenkommt. Er setzt das erst nach Ihrem Ja um. Das steht im Abschnitt „Wenn bei dir schon etwas läuft“ in [EINRICHTUNG.md](EINRICHTUNG.md).
 
 ## So richten Sie den Starter ein
 
