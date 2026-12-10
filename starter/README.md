@@ -1,4 +1,4 @@
-# Starter: Werkzeuge und Vorlagen für ein sparsames Bot-System
+# Starterpaket: Werkzeuge und Vorlagen für ein sparsames Bot-System
 
 Dieser Ordner enthält alles, was Sie zum Einrichten eines sparsamen Bot-Systems herunterladen können: kleine Skripte ohne Sprachmodell, Vorlagen und Skills. Die Skripte erledigen das, wofür kein Sprachmodell nötig ist: zählen, vergleichen, suchen, nachsehen, ob sich etwas getan hat. So lesen Ihre Bots nur noch, was wirklich ein Urteil braucht, und das spart Tokens.
 
@@ -9,11 +9,11 @@ Warum das so ist und wie die Teile zusammenspielen, steht im Buch. Hier finden S
 
 Läuft bei Ihrem Bot schon etwas, zum Beispiel eine Karte, ein Protokoll oder ein Wächter? Dann ersetzt der Bot nichts und führt nichts doppelt ein, sondern warnt Sie, zeigt Ihnen, was er gefunden hat, und schlägt einen Plan vor, wie beides zusammenkommt. Er setzt das erst nach Ihrem Ja um. Das steht im Abschnitt „Wenn bei dir schon etwas läuft“ in [EINRICHTUNG.md](EINRICHTUNG.md).
 
-## So richten Sie den Starter ein
+## So richten Sie das Starterpaket ein
 
 Sie müssen nichts selbst programmieren. Kopieren Sie diesen Satz in den Chat Ihres Hauptbots:
 
-> Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/starter/EINRICHTUNG.md und richte den Starter für mich ein. Zeig mir vor jedem Schritt, was du einbauen willst, und baue nichts ohne mein Ja ein.
+> Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/starter/EINRICHTUNG.md und richte das Starterpaket für mich ein. Zeig mir vor jedem Schritt, was du einbauen willst, und baue nichts ohne mein Ja ein.
 
 Ihr Bot lädt die Dateien herunter, führt den Selbsttest aus und schlägt Ihnen dann Schritt für Schritt vor, was er einrichtet.
 

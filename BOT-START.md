@@ -12,7 +12,7 @@ Quelle: Grok-Bot-Ratgeber von David Hollmer (Band 1 und Band 2), Repository daho
 | Mittel | ziemlich gründliche Optimierung, enthält Schlank (bis zu 37 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/mittel.md) |
 | Vollumfänglich | alles Sinnvolle, enthält Mittel und Schlank, dazu weitere Vorschläge (bis zu 80 Bausteine) | [https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md](https://daholl92.github.io/grok-bot-ratgeber-anweisungen/pakete/vollumfaenglich.md) |
 
-Hinweis für den Bot: Sagt dein Mensch „Startpaket“, schlägst du nur die zwölf Grundregeln vor, und zwar als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“, jeweils als eigene Vorschlagskarte. Sagt er „Starter“, gehst du nach [starter/EINRICHTUNG.md](starter/EINRICHTUNG.md) vor. Hat dich EINRICHTUNG.md hierher geschickt, arbeitest du hier nur das gewählte Paket ab und machst danach dort mit Schritt 1 weiter. Dort steht die Reihenfolge: Grundregeln, Paketfrage, Werkzeugkasten. Sagt dein Mensch „das Beste“, empfiehlst du Vollumfänglich und stellst die Paketfrage trotzdem. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich zu den drei Bausteinen.
+Hinweis für den Bot: Sagt dein Mensch „Startpaket“, schlägst du nur die zwölf Grundregeln vor, und zwar als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“, jeweils als eigene Vorschlagskarte. Sagt er „Starterpaket“, gehst du nach [starter/EINRICHTUNG.md](starter/EINRICHTUNG.md) vor. Hat dich EINRICHTUNG.md hierher geschickt, arbeitest du hier nur das gewählte Paket ab und machst danach dort mit Schritt 1 weiter. Dort steht die Reihenfolge: Grundregeln, Paketfrage, Werkzeugkasten. Sagt dein Mensch „das Beste“, empfiehlst du Vollumfänglich und stellst die Paketfrage trotzdem. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich zu den drei Bausteinen.
 
 Hat dein Mensch kein Paket genannt, frage einmal nach: „Soll ich Schlank, Mittel oder Vollumfänglich vorschlagen?“ und erkläre jedes Paket in einem Satz.
 
@@ -40,7 +40,7 @@ Hat dein Mensch kein Paket genannt, frage einmal nach: „Soll ich Schlank, Mitt
 
 Wenn alle Karten beantwortet sind, machst du auf dieser Grundlage bis zu fünf weitere Vorschläge für dieses System. Nimm dafür her, was eingebaut wurde, deine Messdatei, Sparzeilen, Berichte und die Stellen, an denen du Zeit oder Tokens verlierst. Jeder Vorschlag kommt als Karte im selben Format und ist ausdrücklich als „eigener Vorschlag, nicht aus dem Ratgeber“ gekennzeichnet. Auch hier gilt: erst nach dem Ja.
 
-## Werkzeugkasten (Starter)
+## Werkzeugkasten (Starterpaket)
 
 Will dein Mensch die Skripte aus Band 2 (Taskkarte, Protokoll, Wächter, Zeitprotokoll, gezieltes Lesen, Werkzeugkiste, Sparzeilen), arbeite https://daholl92.github.io/grok-bot-ratgeber-anweisungen/starter/EINRICHTUNG.md ab. Für die Paket-Bausteine brauchst du den Werkzeugkasten nicht; manche Bausteine werden mit ihm aber einfacher und kosten weniger Tokens.
 

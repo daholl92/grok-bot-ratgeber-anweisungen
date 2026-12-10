@@ -1,6 +1,6 @@
-# Grok-Bot-Ratgeber von David Hollmer: Anweisungen, Starter und Werkzeugkasten
+# Grok-Bot-Ratgeber von David Hollmer: Anweisungen, Starterpaket und Werkzeugkasten
 
-Diese Sammlung gehört zu den beiden Ratgebern von David Hollmer. Sie enthält alle kopierbaren Anweisungen aus beiden Büchern, Übungsdateien zu Band 1 und einen Starter mit Werkzeugkasten zu Band 2. In den Büchern steht, warum etwas hilft, wann es nicht passt und wie Sie abwägen.
+Diese Sammlung gehört zu den beiden Ratgebern von David Hollmer. Sie enthält alle kopierbaren Anweisungen aus beiden Büchern, Übungsdateien zu Band 1 und ein Starterpaket mit Werkzeugkasten zu Band 2. In den Büchern steht, warum etwas hilft, wann es nicht passt und wie Sie abwägen.
 
 Webseite zum Kopieren: https://daholl92.github.io/grok-bot-ratgeber-anweisungen/
 
@@ -15,7 +15,7 @@ Webseite zum Kopieren: https://daholl92.github.io/grok-bot-ratgeber-anweisungen/
 2. **Richtig anweisen.** Die gute Anweisung in fünf Bestandteilen und die ersten Tests (Band 1, Kapitel 4).
 3. **Mehrere Bots und feste Regeln.** Oberbot, Unterbots, Hausregeln (Band 1, Kapitel 5 und 6).
 4. **Überblick behalten.** Auftragsliste, Taskkarte, Zeitschätzungen (Band 1, Kapitel 10).
-5. **Der Starter.** Grundregeln, drei Pakete und der Werkzeugkasten im Ordner [starter/](starter/README.md) (Band 2, Vorwort und Kapitel 1 bis 9).
+5. **Das Starterpaket.** Grundregeln, drei Pakete und der Werkzeugkasten im Ordner [starter/](starter/README.md) (Band 2, Vorwort und Kapitel 1 bis 9).
 6. **Gezielt sparen.** Die einzelnen Sparmaßnahmen auf der Webseite im Bereich Band 2.
 
 ## Schnellstart für Ihren Bot
@@ -24,11 +24,11 @@ Für die Pakete sagen Sie Ihrem Bot diesen Satz:
 
 > Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/BOT-START.md und bearbeite für mich das Paket Schlank. Prüfe zuerst, was mein System schon hat, wähle selbst aus, was mir etwas bringt, und mach mir dann der Reihe nach gut erklärte Vorschlagskarten. Baue nichts ohne mein Ja ein.
 
-Ersetzen Sie „Schlank“ durch „Mittel“ oder „Vollumfänglich“, wenn Sie ein anderes Paket möchten. Für den ganzen Starter mit Grundregeln, Paket und Werkzeugkasten:
+Ersetzen Sie „Schlank“ durch „Mittel“ oder „Vollumfänglich“, wenn Sie ein anderes Paket möchten. Für das ganze Starterpaket mit Grundregeln, Paket und Werkzeugkasten:
 
-> Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/starter/EINRICHTUNG.md und richte den Starter für mich ein. Prüfe zuerst, was mein System schon hat, und mach mir dann der Reihe nach Vorschlagskarten. Baue nichts ohne mein Ja ein.
+> Lies https://daholl92.github.io/grok-bot-ratgeber-anweisungen/starter/EINRICHTUNG.md und richte das Starterpaket für mich ein. Prüfe zuerst, was mein System schon hat, und mach mir dann der Reihe nach Vorschlagskarten. Baue nichts ohne mein Ja ein.
 
-Hinweis für den Bot: Zuerst kommt immer Schritt 0: Prüfe, was auf dem System deines Menschen schon läuft (Bots, Skills, Routinen, Skripte, Ordner, Regeln in Profil und Gedächtnis), ersetze oder lösche nichts, was eine sinnvolle eigene Ergänzung sein könnte, schlage bei Überschneidungen einen Plan zum Zusammenlegen vor und frag im Zweifel nach; setze erst nach dem Ja deines Menschen um. Sagt dein Mensch „Startpaket“, schlägst du nur die zwölf Grundregeln vor, und zwar als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“, jeweils als eigene Vorschlagskarte. Sagt er „Starter“, gehst du nach [starter/EINRICHTUNG.md](starter/EINRICHTUNG.md) vor. Dort steht die Reihenfolge: Grundregeln, Paketfrage, Werkzeugkasten. Sagt dein Mensch „das Beste“, empfiehlst du Vollumfänglich und stellst die Paketfrage trotzdem. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich zu den drei Bausteinen.
+Hinweis für den Bot: Zuerst kommt immer Schritt 0: Prüfe, was auf dem System deines Menschen schon läuft (Bots, Skills, Routinen, Skripte, Ordner, Regeln in Profil und Gedächtnis), ersetze oder lösche nichts, was eine sinnvolle eigene Ergänzung sein könnte, schlage bei Überschneidungen einen Plan zum Zusammenlegen vor und frag im Zweifel nach; setze erst nach dem Ja deines Menschen um. Sagt dein Mensch „Startpaket“, schlägst du nur die zwölf Grundregeln vor, und zwar als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“, jeweils als eigene Vorschlagskarte. Sagt er „Starterpaket“, gehst du nach [starter/EINRICHTUNG.md](starter/EINRICHTUNG.md) vor. Dort steht die Reihenfolge: Grundregeln, Paketfrage, Werkzeugkasten. Sagt dein Mensch „das Beste“, empfiehlst du Vollumfänglich und stellst die Paketfrage trotzdem. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich zu den drei Bausteinen.
 
 ## Die drei Pakete
 
@@ -44,7 +44,7 @@ Der Bot schlägt nur vor, was zu Ihrem System passt. Zusätzlich gibt es 24 Beis
 
 | Pfad | Inhalt |
 |---|---|
-| [starter/](starter/README.md) | Starter zu Band 2: Werkzeugkasten (Skripte mit Selbsttest), Vorlagen, Skills, Einrichtungsanleitung für den Bot |
+| [starter/](starter/README.md) | Starterpaket zu Band 2: Werkzeugkasten (Skripte mit Selbsttest), Vorlagen, Skills, Einrichtungsanleitung für den Bot |
 | [testdateien/](testdateien/) | erfundene Übungsdateien mit Lösungsblättern zu Band 1, Kapitel 2, 3, 4 und 7 |
 | [BOT-START.md](BOT-START.md) | Einstieg für Bots: Ablauf, Kartenformat, Sicherheitsregeln |
 | [pakete/](pakete/README.md) | die drei Paketlisten |
