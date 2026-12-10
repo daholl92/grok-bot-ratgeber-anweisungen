@@ -106,7 +106,39 @@ def slugify(name: str) -> str:
 
 def load():
     os.makedirs(DIR, exist_ok=True)
-    s = json.load(open(ST)) if os.path.exists(ST) else {"rows": {}, "done": [], "day": ""}
+    s = None
+    fremd = False
+    if os.path.exists(ST):
+        try:
+            s = json.load(open(ST))
+        except (ValueError, OSError):
+            fremd = True
+        if s is not None and (not isinstance(s, dict) or "rows" not in s):
+            fremd = True
+    if fremd:
+        # Fremde oder unlesbare Statusdatei: erst sichern, dann deutlich warnen,
+        # nie still überschreiben.
+        import shutil
+        sicherung = ST + ".bak-" + time.strftime("%Y%m%d-%H%M%S")
+        shutil.copy2(ST, sicherung)
+        print(
+            t(
+                "WARNUNG: Die vorhandene Statusdatei hat ein anderes Format als dieses Skript.\n"
+                "  Gesichert als: " + sicherung + "\n"
+                "  Die alten Aufträge stehen NICHT auf der Karte. Übernimm die offenen Aufträge mit\n"
+                "  status.py start \"Name\" Prozent und prüfe, ob daneben ein zweites Kartenskript läuft.",
+                "WARNING: The existing status file has a different format than this script.\n"
+                "  Backed up as: " + sicherung + "\n"
+                "  The old tasks are NOT on the card. Take over the open tasks with\n"
+                "  status.py start \"name\" percent and check whether a second card script is running.",
+            ),
+            file=sys.stderr,
+        )
+        log("fremde-statusdatei", "gesichert: " + sicherung)
+        if not isinstance(s, dict):
+            s = {}
+    if s is None:
+        s = {"rows": {}, "done": [], "day": ""}
     day = time.strftime("%Y-%m-%d")
     if s.get("day") != day:
         s["done"] = []
@@ -116,6 +148,8 @@ def load():
         ("ids", {}), ("waiting_reason", {}), ("notes", {}), ("halt", []),
     ):
         s.setdefault(k, default)
+    if fremd:
+        save(s)  # ab jetzt im eigenen Format; die Sicherung bleibt liegen
     return s
 
 

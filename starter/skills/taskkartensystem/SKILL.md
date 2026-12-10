@@ -29,7 +29,7 @@ Zweck: Übersicht. Mensch und Hauptbot sehen auf einen Blick, welche Aufträge l
 
 ## Schritte
 
-1. **Einrichten.** Ordner `werkzeugkasten/` aus dem Starter an einen beschreibbaren Ort kopieren. `STATUS_DIR` auf einen Datenordner setzen, z. B. `export STATUS_DIR="$HOME/taskkarte-daten"`. Selbsttest ausführen: `./werkzeugkasten/test_werkzeugkasten.sh`.
+1. **Einrichten.** Ordner `werkzeugkasten/` aus dem Starter an einen beschreibbaren Ort kopieren. `STATUS_DIR` auf einen Datenordner setzen, z. B. `export STATUS_DIR="$HOME/gemeinsam/taskkarte"`. Selbsttest ausführen: `./werkzeugkasten/test_werkzeugkasten.sh`.
 2. **Auftrag anlegen.** `python3 status.py start "<AUFTRAG>" 10`. Der Name ist kurz und stabil, denn er ist der Schlüssel.
 3. **Phase notieren.** `python3 status.py note "<AUFTRAG>" "Phase: Entwurf, Bilder offen"`. Eine identische Notiz meldet `NOTE_UNVERAENDERT` und setzt nichts zurück.
 4. **Fortschritt melden.** Entweder `status.py set "<AUFTRAG>" 40` oder über das Protokoll: `python3 postfach.py post <POSTFACH> <BOT_NAME> --karte "<AUFTRAG>" "FORTSCHRITT 40 % Teil A geprüft"`. Das Zusatzskript `postfach_hook.py` wertet nur ausdrückliche Zeilen: ein Stichwort (START, FORTSCHRITT, FERTIG, FEHLER oder PROBLEM, FRAGE) oder `--karte`/`--id`. Eine Prozentzahl im Fließtext ohne beides zählt nicht. Mit `--karte` oder `--id` ist der Auftrag eindeutig, ohne Hinweis versucht der Hook den Namen im Text zu finden und überspringt die Zeile, wenn er nicht eindeutig ist.
@@ -48,7 +48,7 @@ Zweck: Übersicht. Mensch und Hauptbot sehen auf einen Blick, welche Aufträge l
 ## Beispiel
 
 ```bash
-export STATUS_DIR="$HOME/taskkarte-daten"
+export STATUS_DIR="$HOME/gemeinsam/taskkarte"
 python3 status.py start "Newsletter-Entwurf" 10
 python3 status.py note  "Newsletter-Entwurf" "Phase: Text fertig, Bilder offen"
 python3 postfach.py post allgemein <BOT_NAME> --karte "Newsletter-Entwurf" "FORTSCHRITT 60 % Bilder eingesetzt"

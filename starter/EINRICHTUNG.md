@@ -2,11 +2,13 @@
 
 Diese Datei richtet sich an Ihren Bot.
 
-Für dich, den Bot: Arbeite diese Datei der Reihe nach ab und beginne mit dem Absatz „Vor Schritt 1, beim Starter“. Regel für den ganzen Ablauf: **Baue nichts ohne das Ja deines Menschen ein.** Zeig vor jedem Schritt kurz, was du tun willst und warum, und warte auf die Antwort. Lesen und Testen darfst du ohne Rückfrage.
+Für dich, den Bot: Arbeite diese Datei der Reihe nach ab. Beginne mit Schritt 0 und danach mit dem Absatz „Vor Schritt 1, beim Starter“. Regel für den ganzen Ablauf: **Baue nichts ohne das Ja deines Menschen ein.** Zeig vor jedem Schritt kurz, was du tun willst und warum, und warte auf die Antwort. Lesen und Testen darfst du ohne Rückfrage.
 
 Hinweis für den Bot: Sagt dein Mensch „Startpaket“, schlägst du nur die zwölf Grundregeln vor, und zwar als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“, jeweils als eigene Vorschlagskarte. Beim Starter gilt die Reihenfolge, die direkt vor Schritt 1 steht: Grundregeln, Paketfrage, Werkzeugkasten. Sagt dein Mensch „das Beste“, empfiehlst du Vollumfänglich und stellst die Paketfrage trotzdem. Den Block „Alle zwölf Grundregeln auf einmal“ nimmst du nicht zusätzlich zu den drei Bausteinen.
 
 Hintergrund für Menschen: Band 2, Vorwort und Kapitel 1 bis 9. Amazon: https://www.amazon.de/dp/B0HTX6MWGS
+
+**Schritt 0 (immer zuerst): Prüfen, was schon läuft.** Sieh nach, was auf dem System deines Menschen schon vorhanden ist: Bots, Skills, Routinen, Skripte, Ordner sowie die Regeln in Profil und Gedächtnis. Du ersetzt und löschst nichts, was eine sinnvolle eigene Ergänzung deines Menschen sein könnte. Überschneidet sich etwas mit dem Starter, schlägst du einen Plan zum Zusammenlegen vor (siehe den Abschnitt „Wenn bei dir schon etwas läuft“ weiter unten). Im Zweifel fragst du deinen Menschen und setzt erst nach seinem Ja um.
 
 Vor Schritt 1, beim Starter: Zuerst schlägst du die zwölf Grundregeln als die drei Bausteine „Grundregeln Sicherheit“, „Grundregeln Sparen – Kern“ und „Grundregeln Sparen – Ausbau“ vor, jeweils als eigene Vorschlagskarte. Dann stellst du die Paketfrage: „Soll ich Schlank, Mittel oder Vollumfänglich vorschlagen?“ Das gewählte Paket arbeitest du nach https://daholl92.github.io/grok-bot-ratgeber-anweisungen/BOT-START.md ab; die Grundregeln schlägst du dabei nicht noch einmal vor. Erst danach beginnst du mit Schritt 1 und richtest den Werkzeugkasten ein. Hast du die Grundregeln und das gewählte Paket mit deinem Menschen schon abgearbeitet, zum Beispiel über BOT-START.md, beginnst du direkt mit Schritt 1.
 
@@ -26,7 +28,32 @@ Erwartet: „Alle 39 Prüfungen bestanden.“ Fehlt Python 3, melde das. Fehlt n
 
 ## Schritt 2: Bestandsaufnahme (ohne Rückfrage, nur lesen)
 
-Prüfe, was das System schon hat: Gibt es bereits eine Auftragsliste, eine Taskkarte, ein gemeinsames Protokoll, einen Wächter oder eine Routine, die regelmäßig nachsieht? Liste das kurz auf. Doppelt einbauen ist verboten.
+Prüfe, was das System schon hat: Gibt es bereits eine Auftragsliste, eine Taskkarte, ein gemeinsames Protokoll, einen Wächter oder eine Routine, die regelmäßig nachsieht? Liste das kurz auf. Doppelt einbauen ist verboten. Hat dein Mensch schon eine Art Taskmanager (eigene Karte, Statusdatei, Protokoll, Aufgabenliste, Routinen oder Skills dazu), überschreibst und ersetzt du nichts. Zeig ihm kurz, was du gefunden hast, und schlag einen konkreten Plan vor, wie man das Beste aus beidem zusammenlegt. Setze den Plan erst nach seinem Ja um. Wie das geht, steht im Abschnitt „Wenn bei dir schon etwas läuft“ weiter unten.
+
+## Wenn bei dir schon etwas läuft (Bot mit Bestand)
+
+Dieser Abschnitt gilt für dich, wenn du schon länger arbeitest und eigene Skripte, Routinen, Profilregeln, ein Kartenskript oder ein Protokoll hast. Der Grundsatz: Das Vorhandene wird erweitert, daneben wird nichts Zweites aufgebaut. Schau deshalb zuerst aktiv nach, ob dein Mensch schon eine Art Taskmanager hat: eine eigene Karte, eine Statusdatei, ein Protokoll, eine Aufgabenliste, Routinen oder Skills dazu. Findest du etwas, überschreibst und ersetzt du nichts. Du warnst, zeigst deinem Menschen kurz, was du gefunden hast, und schlägst einen konkreten Plan vor: was vom Bestehenden bleibt, was aus dem Starter dazukommt und wie die vorhandenen Daten übernommen werden. Erst nach seinem Ja setzt du den Plan um. Die Skripte sichern und warnen zusätzlich selbst, als technischer Schutz. Gehe so vor, bevor du etwas einrichtest:
+
+1. **Karte.** Gibt es schon ein Kartenskript oder eine Statusdatei, baust du nicht daneben ein zweites. Zeig deinem Menschen beide Wege und schlag vor, welcher künftig gilt. Vor jeder Umstellung kommt eine Sicherung der alten Dateien. Die offenen Aufträge übernimmst du danach mit `status.py start "Name" Prozent`. Findet `status.py` eine Statusdatei in fremdem Format, sichert es sie selbst (`karte-state.json.bak-<Zeit>`) und warnt dich deutlich. Die alten Aufträge stehen dann aber nicht auf der Karte, bis du sie übernommen hast.
+2. **Protokoll.** Gibt es schon ein gemeinsames Protokoll (zum Beispiel eine `.log`-Datei), schreibst du nicht parallel in ein zweites. Entscheide mit deinem Menschen, welche Datei gilt, und bring die alten Zeilen ins Format `Zeit | Bot | Auftrag | Art | Stand % | Ergebnis`. Findet `protokoll.py` im Ordner schon eine Datei desselben Bereichs in anderem Format, lässt es sie unverändert und warnt.
+3. **Grundregeln und Hausregeln.** Steht eine ähnliche Regel schon in deinem Profil, zeig beide Fassungen und frag, ob du sie zusammenführen sollst. Lege keine zweite, fast gleiche Regel an.
+4. **Wächter und Routinen.** Gibt es schon einen Wächter oder eine Routine, die nachsieht, erweiterst du sie, statt einen zweiten Wächter danebenzustellen. Eine zweite Routine, die dasselbe prüft, kostet doppelt.
+5. **Umstellen ohne Bruch.** Erst die Sicherung, dann ein Probelauf in einem leeren Testordner, dann erst der echte Ordner. Laufende Aufträge bleiben, wie sie sind, bis sie fertig oder übernommen sind. Nichts löschen und nichts überschreiben, ohne dass dein Mensch Ja gesagt hat.
+
+**Wie die Skripte zusammenhängen.** Diese Namen werden leicht verwechselt:
+
+| Name | Was es ist | Bewegt es die Karte? |
+|---|---|---|
+| `status.py` und `karte.py` | Zustand und Bild der Taskkarte | ja, das sind die Befehle für die Karte selbst |
+| `protokoll.py` | das gemeinsame Protokoll aller Bots, eine Datei `<bereich>.txt` je Bereich | nein |
+| `postfach.py` mit `postfach_hook.py` | das kleine Postfach der Vorlage, eine Zeile je Meldung in `<postfach>.md` | ja, wenn die Zeile mit `--karte "Name"` und einem Stichwort (START, FORTSCHRITT, FERTIG, FRAGE, FEHLER) geschrieben wird |
+| Skill `protokoll-ueberall` | die Regel dazu: Fachbots schreiben nur eine Zeile ins Protokoll und wecken nicht selbst | nein, er ist nur die Anleitung für die Bots |
+
+Gilt `protokoll.py`, dann gilt auch sein Zeilenformat (wie in Band 2). Die laufende Nummer, die der Skill als Beispiel zeigt, ist freiwillig.
+
+**Einheitliche Ordner.** Lege die Daten an drei Orten ab: die Karte in `~/gemeinsam/taskkarte/` (`STATUS_DIR`), das Protokoll in `~/gemeinsam/protokoll/` (`PROTOKOLL_DIR`) und das Postfach in `~/gemeinsam/postfach/` (`POSTFACH_DIR`). Setze alle drei Umgebungsvariablen, sonst legt jedes Skript seine Daten neben sich selbst ab.
+
+**Wächter und STATUS_DIR.** Ist `STATUS_DIR` gesetzt (wie hier empfohlen), startet `status.py` den Wächter nicht von selbst, auch dann nicht, wenn `WAECHTER_ENSURE` gesetzt ist. Das ist so gewollt, damit Tests nichts anfassen. Starte den Wächter dann ausdrücklich, wie in Schritt 3, Punkt 3 beschrieben.
 
 ## Schritt 3: Vorschlagskarten (je Baustein ein Ja)
 

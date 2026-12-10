@@ -79,7 +79,23 @@ def main(argv):
             print(t("Eine Zeile, höchstens 300 Zeichen.", "One line, at most 300 characters."))
             return 1
         z = "%s | %s | %s | %s | %s | %s" % (datetime.now().strftime("%d.%m. %H:%M"), bot, auftrag, art, stand, erg)
-        with open(os.path.join(pdir(), bereich + ".txt"), "a", encoding="utf-8") as f:
+        ziel = os.path.join(pdir(), bereich + ".txt")
+        if not os.path.exists(ziel):
+            # Gibt es schon ein Protokoll desselben Bereichs in anderem Format (z. B. .log)?
+            fremde = [f for f in os.listdir(pdir())
+                      if f.lower().startswith(bereich.lower() + ".") and not f.lower().endswith(".txt")]
+            if fremde:
+                print(t(
+                    "WARNUNG: Im Ordner liegt schon " + ", ".join(fremde) + " (anderes Format). Die Datei bleibt unverändert,\n"
+                    "  neue Zeilen kommen in " + bereich + ".txt. Zum Zusammenführen: alte Zeilen ins Format\n"
+                    "  Zeit | Bot | Auftrag | Art | Stand % | Ergebnis bringen und an " + bereich + ".txt anhängen.\n"
+                    "  Die alte Datei erst weglegen, wenn alles übernommen ist.",
+                    "WARNING: The folder already has " + ", ".join(fremde) + " (other format). That file stays unchanged,\n"
+                    "  new lines go to " + bereich + ".txt. To merge: bring the old lines into the format\n"
+                    "  time | bot | task | type | percent | result and append them to " + bereich + ".txt.\n"
+                    "  Set the old file aside only when everything has been taken over.",
+                ), file=sys.stderr)
+        with open(ziel, "a", encoding="utf-8") as f:
             f.write(z + "\n")
         print(z)
         return 0

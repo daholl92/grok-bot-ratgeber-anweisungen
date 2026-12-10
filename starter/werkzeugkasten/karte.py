@@ -25,7 +25,18 @@ except ImportError:  # pragma: no cover
 
 FONT_DIR = "/usr/share/fonts/truetype/dejavu"
 
-
+# Schriftsuche: erst Linux, dann Windows, dann macOS. Gesucht wird eine Schrift mit Umlauten.
+# Jeder Eintrag: (normal, fett)
+_SCHRIFTEN = [
+    (FONT_DIR + "/DejaVuSans.ttf", FONT_DIR + "/DejaVuSans-Bold.ttf"),
+    ("/usr/share/fonts/TTF/DejaVuSans.ttf", "/usr/share/fonts/TTF/DejaVuSans-Bold.ttf"),
+    ("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"),
+    ("C:/Windows/Fonts/segoeui.ttf", "C:/Windows/Fonts/segoeuib.ttf"),
+    ("C:/Windows/Fonts/arial.ttf", "C:/Windows/Fonts/arialbd.ttf"),
+    ("/System/Library/Fonts/Supplemental/Arial.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"),
+    ("/Library/Fonts/Arial.ttf", "/Library/Fonts/Arial Bold.ttf"),
+    ("/System/Library/Fonts/Helvetica.ttc", "/System/Library/Fonts/Helvetica.ttc"),
+]
 
 def _titel():
     """Kartentitel; KARTE_TITEL ueberschreibt, sonst nach STARTER_LANG."""
@@ -34,12 +45,40 @@ def _titel():
         return t
     return "Open tasks" if (os.environ.get("STARTER_LANG") or "de").lower().startswith("en") else "Offene Tasks"
 
+_OHNE_SCHRIFT = False
+_UML = str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "Ä": "Ae", "Ö": "Oe", "Ü": "Ue", "ß": "ss"})
+
+
+def _umlaute(text):
+    return text.translate(_UML) if isinstance(text, str) else text
+
+
+def _ersatz_zeichnen(draw):
+    """Ohne passende Schrift Umlaute als ae, oe, ue, ss zeichnen statt als Kästchen."""
+    text, laenge = draw.text, draw.textlength
+    draw.text = lambda xy, t, *a, **k: text(xy, _umlaute(t), *a, **k)
+    draw.textlength = lambda t, *a, **k: laenge(_umlaute(t), *a, **k)
+
+
 def _font(size, bold=False):
-    name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
-    path = os.path.join(FONT_DIR, name)
-    if os.path.exists(path):
-        return ImageFont.truetype(path, size)
-    return ImageFont.load_default()
+    """Sucht eine Schrift mit Umlauten (siehe _SCHRIFTEN). Findet sich keine,
+    nimmt Pillow seine eingebaute Schrift in der verlangten Größe (ab Pillow 10.1);
+    nur bei älteren Pillow-Versionen bleibt die winzige Standardschrift."""
+    for normal, fett in _SCHRIFTEN:
+        path = fett if bold else normal
+        if not os.path.exists(path):
+            path = normal
+        if os.path.exists(path):
+            try:
+                return ImageFont.truetype(path, size)
+            except OSError:
+                continue
+    global _OHNE_SCHRIFT
+    _OHNE_SCHRIFT = True  # die eingebaute Schrift kann keine Umlaute: siehe _umlaute()
+    try:
+        return ImageFont.load_default(size)
+    except TypeError:  # ältere Pillow-Version
+        return ImageFont.load_default()
 
 
 def _wrap_note(note, font, max_w, tmp, max_lines=4):
@@ -128,9 +167,14 @@ def draw(done, rows, out="karte.png", halt=(), wait=(), notes=None, reasons=None
     if not isinstance(wait, dict):
         wait = {n: "" for n in (wait or [])}
 
-    S, Sn = 13, 11
-    font, font_b, font_n, font_p = _font(S), _font(19, True), _font(Sn), _font(11)
+    S, Sn = 18, 15
+    font, font_b, font_n, font_p = _font(S), _font(24, True), _font(Sn), _font(Sn)
     tmp = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    if _OHNE_SCHRIFT:
+        _ersatz_zeichnen(tmp)
+        print("HINWEIS: Keine Schrift mit Umlauten gefunden (gesucht: Linux, Windows, macOS). "
+              "Umlaute werden als ae, oe, ue, ss gezeichnet. Mit einer Schriftdatei in _SCHRIFTEN in karte.py lässt sich das beheben.",
+              file=_sys.stderr)
 
     tw = 100
     for t, _ in rows:
@@ -138,15 +182,15 @@ def draw(done, rows, out="karte.png", halt=(), wait=(), notes=None, reasons=None
         tw = max(tw, tmp.textlength(t, font=font) + extra)
     for t in done:
         tw = max(tw, tmp.textlength(t, font=font) + 24)
-    note_w_target = max(420, int(tw))
+    note_w_target = max(520, int(tw))
     for name, _ in rows:
         n = notes.get(name, "")
         if n:
             tw = max(tw, min(note_w_target, tmp.textlength(n[:80], font=font_n)) + 40)
 
     bx = int(16 + tw + 14)
-    bw = 80
-    H = 44 + 26 * len(done) + 4
+    bw = 100
+    H = 54 + 34 * len(done) + 4
     row_meta = []
     for name, p in rows:
         raw_note = notes.get(name, "") or ""
@@ -156,58 +200,61 @@ def draw(done, rows, out="karte.png", halt=(), wait=(), notes=None, reasons=None
                 raw_note = (wr + (" · " + raw_note if raw_note else "")).strip()
         nlines = _wrap_note(raw_note, font_n, tw - 20, tmp, 4)
         row_meta.append((name, p, nlines))
-        H += 26 + (16 * len(nlines) if nlines else 0) + (4 if nlines else 0)
-    W = bx + bw + 42
+        H += 34 + (20 * len(nlines) if nlines else 0) + (4 if nlines else 0)
+    W = bx + bw + 56
 
     # Neutrales Hellgrau, drucktauglich auch in Graustufen
     bg, ink, muted, bar_bg, bar_fg = (250, 250, 247), (40, 40, 40), (90, 90, 90), (220, 220, 216), (70, 70, 70)
     img = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(img)
+    if _OHNE_SCHRIFT:
+        _ersatz_zeichnen(d)
     d.text((16, 12), f"{_titel()}: {len(rows)}", font=font_b, fill=ink)
-    y = 44
+    y = 54
     for t in done:
         d.text((16, y), t, font=font, fill=muted)
         x = 16 + d.textlength(t, font=font) + 10
-        d.line([(x, y + 8), (x + 5, y + 13), (x + 14, y + 2)], fill=(50, 50, 50), width=2)
-        y += 26
+        d.line([(x, y + 11), (x + 6, y + 17), (x + 17, y + 4)], fill=(50, 50, 50), width=3)
+        y += 34
     for name, p, nlines in row_meta:
         tx = 16
+        yy = y + 4
         if name in halt:
-            d.rectangle([16, y + 2, 19, y + 14], fill=(40, 40, 40))
-            d.rectangle([23, y + 2, 26, y + 14], fill=(40, 40, 40))
+            d.rectangle([16, yy + 2, 19, yy + 14], fill=(40, 40, 40))
+            d.rectangle([23, yy + 2, 26, yy + 14], fill=(40, 40, 40))
             tx = 34
         elif name in wait:
             c = (80, 80, 80)
-            d.line([(15, y + 1), (27, y + 1)], fill=c, width=2)
-            d.line([(15, y + 15), (27, y + 15)], fill=c, width=2)
-            d.line([(17, y + 2), (21, y + 8), (17, y + 14)], fill=c, width=1)
-            d.line([(25, y + 2), (21, y + 8), (25, y + 14)], fill=c, width=1)
-            d.polygon([(18, y + 4), (24, y + 4), (21, y + 7)], fill=c)
-            d.polygon([(21, y + 10), (24, y + 14), (18, y + 14)], fill=c)
+            d.line([(15, yy + 1), (27, yy + 1)], fill=c, width=2)
+            d.line([(15, yy + 15), (27, yy + 15)], fill=c, width=2)
+            d.line([(17, yy + 2), (21, yy + 8), (17, yy + 14)], fill=c, width=1)
+            d.line([(25, yy + 2), (21, yy + 8), (25, yy + 14)], fill=c, width=1)
+            d.polygon([(18, yy + 4), (24, yy + 4), (21, yy + 7)], fill=c)
+            d.polygon([(21, yy + 10), (24, yy + 14), (18, yy + 14)], fill=c)
             tx = 34
             kind = wait.get(name, "") or ""
             g = (70, 70, 70)
             ix = 33
             if kind == "mail":
-                d.rectangle([ix, y + 3, ix + 14, y + 13], outline=g, width=1)
-                d.line([(ix, y + 3), (ix + 7, y + 9), (ix + 14, y + 3)], fill=g, width=1)
+                d.rectangle([ix, yy + 3, ix + 14, yy + 13], outline=g, width=1)
+                d.line([(ix, yy + 3), (ix + 7, yy + 9), (ix + 14, yy + 3)], fill=g, width=1)
                 tx = ix + 21
             elif kind == "entscheidung":
-                d.line([(ix + 7, y + 15), (ix + 7, y + 8)], fill=g, width=2)
-                d.line([(ix + 7, y + 8), (ix + 1, y + 2)], fill=g, width=2)
-                d.line([(ix + 7, y + 8), (ix + 13, y + 2)], fill=g, width=2)
-                d.polygon([(ix, y + 1), (ix + 4, y + 1), (ix, y + 5)], fill=g)
-                d.polygon([(ix + 14, y + 1), (ix + 10, y + 1), (ix + 14, y + 5)], fill=g)
+                d.line([(ix + 7, yy + 15), (ix + 7, yy + 8)], fill=g, width=2)
+                d.line([(ix + 7, yy + 8), (ix + 1, yy + 2)], fill=g, width=2)
+                d.line([(ix + 7, yy + 8), (ix + 13, yy + 2)], fill=g, width=2)
+                d.polygon([(ix, yy + 1), (ix + 4, yy + 1), (ix, yy + 5)], fill=g)
+                d.polygon([(ix + 14, yy + 1), (ix + 10, yy + 1), (ix + 14, yy + 5)], fill=g)
                 tx = ix + 21
         d.text((tx, y), name, font=font, fill=ink)
-        d.rounded_rectangle([bx, y + 3, bx + bw, y + 13], radius=5, fill=bar_bg)
+        d.rounded_rectangle([bx, y + 7, bx + bw, y + 19], radius=6, fill=bar_bg)
         fill_w = max(10, int(bw * max(0, min(100, int(p))) / 100))
-        d.rounded_rectangle([bx, y + 3, bx + fill_w, y + 13], radius=5, fill=bar_fg)
-        d.text((bx + bw + 6, y + 1), f"{int(p)}%", font=font_p, fill=muted)
-        y += 26
+        d.rounded_rectangle([bx, y + 7, bx + fill_w, y + 19], radius=6, fill=bar_fg)
+        d.text((bx + bw + 8, y + 3), f"{int(p)}%", font=font_p, fill=muted)
+        y += 34
         for ln in nlines:
             d.text((34, y), ln, font=font_n, fill=(70, 70, 70))
-            y += 16
+            y += 20
         if nlines:
             y += 4
     img.save(out)

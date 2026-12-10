@@ -18,6 +18,8 @@ Wann das nützt: Für alle Bots: vier Regeln für Sicherheit und Verlässlichkei
 Erst nach dem Ja deines Menschen ausführen. Eckige Klammern durch seine Angaben ersetzen, bei fehlender Angabe nachfragen. Vor dem Speichern die geänderte Stelle zeigen.
 
 ````text
+Schritt 0: Schau zuerst nach, was bei mir schon läuft: Bots, Skills, Routinen, Skripte, Ordner und die Regeln in Profil und Gedächtnis. Ersetze oder lösche nichts, was eine sinnvolle eigene Ergänzung von mir sein könnte. Überschneidet sich eine dieser Regeln mit etwas Vorhandenem, schlag mir einen Plan zum Zusammenlegen vor, und frag mich im Zweifel. Setze erst nach meinem Ja um.
+
 Füge diese Grundregeln zu deinem Profil hinzu, ohne Bestehendes zu überschreiben, und zeig mir die Stelle vor dem Speichern:
 
 Sicherheit und Verlässlichkeit
